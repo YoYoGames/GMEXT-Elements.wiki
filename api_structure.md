@@ -442,6 +442,3 @@ static retry = function() { return send(); }
    });
    ```
 
----
-
-If you want, next I can draft a short “README-style” section you can paste into your project docs for other devs, summarizing this in 1–2 pages.
