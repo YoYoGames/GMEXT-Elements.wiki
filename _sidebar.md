@@ -2,7 +2,7 @@
 
 ### Guides
 
- * [None](api_structure)
+ * [GML Wrapper Structure](api_structure)
 
 ### REST API
 

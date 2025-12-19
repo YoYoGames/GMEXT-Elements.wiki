@@ -19,7 +19,7 @@ If you want, paste your extension’s actual selling points (async pattern, cach
 
 ## Guides
 
-Before you start using this extension make sure to check the [None](api_structure) for a better understanding of it's features.
+Before you start using this extension make sure to check the [GML Wrapper Structure](api_structure) for a better understanding of it's features.
 
 ## Modules
 
