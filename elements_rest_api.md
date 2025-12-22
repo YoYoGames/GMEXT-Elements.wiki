@@ -222,8 +222,8 @@ Upload Apple IAP Receipt. Returns a list of RewardIssuances, which may contain a
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateAppleIapReceipt](elements_rest_schemas#elementscreateappleiapreceipt)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateAppleIapReceipt](elements_rest_schemas#elementscreateappleiapreceipt)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -261,7 +261,7 @@ Searches all instances of ApplicationProfiles associated with  the application. 
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -298,7 +298,7 @@ Performs a full-text search of all applications known to the server.  As with ot
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -332,8 +332,8 @@ Gets the metadata for a single application.  This may include more specific deta
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateApplicationRequest](elements_rest_schemas#elementscreateapplicationrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateApplicationRequest](elements_rest_schemas#elementscreateapplicationrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -368,7 +368,7 @@ Gets the metadata for a single application.  This may include more specific deta
 |Argument|Type|Description|
 |----|----|----|
 |_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -403,8 +403,8 @@ Performs an update to an existing application known to the server.
 |Argument|Type|Description|
 |----|----|----|
 |_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateApplicationRequest](elements_rest_schemas#elementsupdateapplicationrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateApplicationRequest](elements_rest_schemas#elementsupdateapplicationrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -439,7 +439,7 @@ Deletes a specific application known to the server.
 |Argument|Type|Description|
 |----|----|----|
 |_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -474,8 +474,8 @@ Creates a new Facebook ApplicationConfiguration with the specific ID or applicat
 |Argument|Type|Description|
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsFacebookApplicationConfiguration](elements_rest_schemas#elementsfacebookapplicationconfiguration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsFacebookApplicationConfiguration](elements_rest_schemas#elementsfacebookapplicationconfiguration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -511,7 +511,7 @@ Gets a single Facebook application based on unique name or ID.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -547,8 +547,8 @@ Updates an existing Facebook Application profile if it is known to the server.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsFacebookApplicationConfiguration](elements_rest_schemas#elementsfacebookapplicationconfiguration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsFacebookApplicationConfiguration](elements_rest_schemas#elementsfacebookapplicationconfiguration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -584,7 +584,7 @@ Deletes an existing Facebook Application profile if it is known to the server.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -619,8 +619,8 @@ Creates a new Firebase ApplicationConfiguration with the specific ID or applicat
 |Argument|Type|Description|
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsFirebaseApplicationConfiguration](elements_rest_schemas#elementsfirebaseapplicationconfiguration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsFirebaseApplicationConfiguration](elements_rest_schemas#elementsfirebaseapplicationconfiguration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -656,7 +656,7 @@ Gets a single Firebase application based on unique name or ID.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -692,8 +692,8 @@ Updates an existing Firebase Application profile if it is known to the server.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsFirebaseApplicationConfiguration](elements_rest_schemas#elementsfirebaseapplicationconfiguration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsFirebaseApplicationConfiguration](elements_rest_schemas#elementsfirebaseapplicationconfiguration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -729,7 +729,7 @@ Deletes an existing Firebase Application profile if it is known to the server.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -764,8 +764,8 @@ Creates a new GooglePlay ApplicationConfiguration with the specific ID or applic
 |Argument|Type|Description|
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsGooglePlayApplicationConfiguration](elements_rest_schemas#elementsgoogleplayapplicationconfiguration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsGooglePlayApplicationConfiguration](elements_rest_schemas#elementsgoogleplayapplicationconfiguration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -801,7 +801,7 @@ Gets a single Google Play application based on unique name or ID.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -837,8 +837,8 @@ Updates an existing Google Play Application profile if it is known to the server
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsGooglePlayApplicationConfiguration](elements_rest_schemas#elementsgoogleplayapplicationconfiguration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsGooglePlayApplicationConfiguration](elements_rest_schemas#elementsgoogleplayapplicationconfiguration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -874,7 +874,7 @@ Deletes an existing Google Play Application profile if it is known to the server
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -910,9 +910,9 @@ Updates the ProductBundle for the given ApplicationConfiguration
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProductBundle](elements_rest_schemas#elementsproductbundle)|The body included in the the http request.|
-|_content_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The type of the body (this will be used by the mapper to convert the body input to the correct type).|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProductBundle](elements_rest_schemas#elementsproductbundle)|The body to be included in the the http request.|
+|_content_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The type of the body (this will be used by the mapper to convert the body argument to the correct type).|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -947,8 +947,8 @@ Creates a new iOS ApplicationConfiguration with the specific ID or application.
 |Argument|Type|Description|
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsIosApplicationConfiguration](elements_rest_schemas#elementsiosapplicationconfiguration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsIosApplicationConfiguration](elements_rest_schemas#elementsiosapplicationconfiguration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -984,7 +984,7 @@ Gets a single iOS application based on unique name or ID.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1020,8 +1020,8 @@ Updates an existing iOS Application profile if it is known to the server.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsIosApplicationConfiguration](elements_rest_schemas#elementsiosapplicationconfiguration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsIosApplicationConfiguration](elements_rest_schemas#elementsiosapplicationconfiguration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1057,7 +1057,7 @@ Deletes an existing iOS Application profile if it is known to the server.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1093,8 +1093,8 @@ Updates the ProductBundle for the given ApplicationConfiguration
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProductBundle](elements_rest_schemas#elementsproductbundle)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProductBundle](elements_rest_schemas#elementsproductbundle)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1129,8 +1129,8 @@ Creates a new iOS ApplicationConfiguration with the specific ID or application.
 |Argument|Type|Description|
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsMatchmakingApplicationConfiguration](elements_rest_schemas#elementsmatchmakingapplicationconfiguration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsMatchmakingApplicationConfiguration](elements_rest_schemas#elementsmatchmakingapplicationconfiguration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1166,7 +1166,7 @@ Gets a single iOS application based on unique name or ID.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1202,8 +1202,8 @@ Updates an existing iOS Application profile if it is known to the server.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsMatchmakingApplicationConfiguration](elements_rest_schemas#elementsmatchmakingapplicationconfiguration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsMatchmakingApplicationConfiguration](elements_rest_schemas#elementsmatchmakingapplicationconfiguration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1239,7 +1239,7 @@ Deletes an existing iOS Application profile if it is known to the server.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1274,8 +1274,8 @@ Creates a new PSN ApplicationConfiguration with the specific ID or application.
 |Argument|Type|Description|
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsPSNApplicationConfiguration](elements_rest_schemas#elementspsnapplicationconfiguration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsPSNApplicationConfiguration](elements_rest_schemas#elementspsnapplicationconfiguration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1311,7 +1311,7 @@ Gets a single PSN application based on unique name or ID.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1347,8 +1347,8 @@ Updates an existing PSN Application profile if it is known to the server.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsPSNApplicationConfiguration](elements_rest_schemas#elementspsnapplicationconfiguration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsPSNApplicationConfiguration](elements_rest_schemas#elementspsnapplicationconfiguration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1384,7 +1384,7 @@ Deletes an existing PSN Application profile if it is known to the server.
 |----|----|----|
 |_application_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_application_configuration_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1421,7 +1421,7 @@ Requires SUPERUSER access. Gets a pagination of Auth Schemes for the given query
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1455,8 +1455,8 @@ Creates a new Auth Scheme, from the data in the given auth scheme request
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateAuthSchemeRequest](elements_rest_schemas#elementscreateauthschemerequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateAuthSchemeRequest](elements_rest_schemas#elementscreateauthschemerequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1491,7 +1491,7 @@ Gets a specific Auth Scheme by the authSchemeId.
 |Argument|Type|Description|
 |----|----|----|
 |_auth_scheme_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1526,8 +1526,8 @@ Updates an Auth Scheme with the specified data in the auth scheme request.
 |Argument|Type|Description|
 |----|----|----|
 |_auth_scheme_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateAuthSchemeRequest](elements_rest_schemas#elementsupdateauthschemerequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateAuthSchemeRequest](elements_rest_schemas#elementsupdateauthschemerequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1562,7 +1562,7 @@ Deletes an Auth Scheme with the specified id.
 |Argument|Type|Description|
 |----|----|----|
 |_auth_scheme_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1596,8 +1596,8 @@ Begins a session by accepting a session request with parameters matching the spe
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsOAuth2SessionRequest](elements_rest_schemas#elementsoauth2sessionrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsOAuth2SessionRequest](elements_rest_schemas#elementsoauth2sessionrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1634,7 +1634,7 @@ Requires SUPERUSER access. Gets a pagination of Auth Schemes for the given query
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1668,8 +1668,8 @@ Creates a new Auth Scheme, from the data in the given auth scheme request
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateOrUpdateOAuth2AuthSchemeRequest](elements_rest_schemas#elementscreateorupdateoauth2authschemerequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateOrUpdateOAuth2AuthSchemeRequest](elements_rest_schemas#elementscreateorupdateoauth2authschemerequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1704,7 +1704,7 @@ Gets a specific Auth Scheme by the oAuth2AuthSchemeId.
 |Argument|Type|Description|
 |----|----|----|
 |_oauth2_auth_scheme_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1739,8 +1739,8 @@ Updates an Auth Scheme with the specified data in the auth scheme request.
 |Argument|Type|Description|
 |----|----|----|
 |_oauth2_auth_scheme_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsCreateOrUpdateOAuth2AuthSchemeRequest](elements_rest_schemas#elementscreateorupdateoauth2authschemerequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateOrUpdateOAuth2AuthSchemeRequest](elements_rest_schemas#elementscreateorupdateoauth2authschemerequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1775,7 +1775,7 @@ Deletes an Auth Scheme with the specified id.
 |Argument|Type|Description|
 |----|----|----|
 |_oauth2_auth_scheme_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1809,8 +1809,8 @@ Begins a session by accepting a JWT. Upon successful validation against the sche
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsOidcSessionRequest](elements_rest_schemas#elementsoidcsessionrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsOidcSessionRequest](elements_rest_schemas#elementsoidcsessionrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1847,7 +1847,7 @@ Requires SUPERUSER access. Gets a pagination of Auth Schemes for the given query
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1881,8 +1881,8 @@ Creates a new Auth Scheme, from the data in the given auth scheme request
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateOrUpdateOidcAuthSchemeRequest](elements_rest_schemas#elementscreateorupdateoidcauthschemerequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateOrUpdateOidcAuthSchemeRequest](elements_rest_schemas#elementscreateorupdateoidcauthschemerequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1917,7 +1917,7 @@ Gets a specific Auth Scheme by the oidcAuthSchemeId.
 |Argument|Type|Description|
 |----|----|----|
 |_oidc_auth_scheme_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1952,8 +1952,8 @@ Updates an Auth Scheme with the specified data in the auth scheme request.
 |Argument|Type|Description|
 |----|----|----|
 |_oidc_auth_scheme_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsCreateOrUpdateOidcAuthSchemeRequest](elements_rest_schemas#elementscreateorupdateoidcauthschemerequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateOrUpdateOidcAuthSchemeRequest](elements_rest_schemas#elementscreateorupdateoidcauthschemerequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -1988,7 +1988,7 @@ Deletes an Auth Scheme with the specified id.
 |Argument|Type|Description|
 |----|----|----|
 |_oidc_auth_scheme_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2026,7 +2026,7 @@ Gets a pagination of  SmartContracts.
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_api|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|( one of: NEO | ETHEREUM | SOLANA | FLOW | NEAR).|
 |_network|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|( one of: NEO | NEO_TEST | ETHEREUM | ETHEREUM_TEST | BSC | BSC_TEST | POLYGON | POLYGON_TEST | SOLANA | SOLANA_TEST | FLOW | FLOW_TEST | NEAR | NEAR_TEST).|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2060,8 +2060,8 @@ Patches a  Smart Contract entry, associated with the specified deployed script h
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateSmartContractRequest](elements_rest_schemas#elementscreatesmartcontractrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateSmartContractRequest](elements_rest_schemas#elementscreatesmartcontractrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2096,7 +2096,7 @@ Gets a specific  Smart Contract by contractId.
 |Argument|Type|Description|
 |----|----|----|
 |_contract_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2131,8 +2131,8 @@ Patches a  Smart Contract entry, associated with the specified deployed script h
 |Argument|Type|Description|
 |----|----|----|
 |_contract_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateSmartContractRequest](elements_rest_schemas#elementsupdatesmartcontractrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateSmartContractRequest](elements_rest_schemas#elementsupdatesmartcontractrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2167,7 +2167,7 @@ Deletes a  Smart Contract with the specified contractId.
 |Argument|Type|Description|
 |----|----|----|
 |_contract_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2204,7 +2204,7 @@ Gets a pagination of  Wallets. Optionally a user Id can be specified to filter f
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_user_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2238,8 +2238,8 @@ Creates a new  Vault, associated with the given user.
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateVaultRequest](elements_rest_schemas#elementscreatevaultrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateVaultRequest](elements_rest_schemas#elementscreatevaultrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2274,7 +2274,7 @@ Gets a specific  Vault by Id.
 |Argument|Type|Description|
 |----|----|----|
 |_vault_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2309,8 +2309,8 @@ Updates a  Vault with the specified name or id.
 |Argument|Type|Description|
 |----|----|----|
 |_vault_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateVaultRequest](elements_rest_schemas#elementsupdatevaultrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateVaultRequest](elements_rest_schemas#elementsupdatevaultrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2345,7 +2345,7 @@ Deletes a  Vault with the specified id.
 |Argument|Type|Description|
 |----|----|----|
 |_vault_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2385,7 +2385,7 @@ Gets a pagination of  Wallets. Optionally a user Id can be specified to filter f
 |_user_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_api|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|( one of: NEO | ETHEREUM | SOLANA | FLOW | NEAR).|
 |_network|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|( one of: NEO | NEO_TEST | ETHEREUM | ETHEREUM_TEST | BSC | BSC_TEST | POLYGON | POLYGON_TEST | SOLANA | SOLANA_TEST | FLOW | FLOW_TEST | NEAR | NEAR_TEST).|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2420,8 +2420,8 @@ Creates a new  Wallet, associated with the given user.
 |Argument|Type|Description|
 |----|----|----|
 |_vault_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsCreateWalletRequest](elements_rest_schemas#elementscreatewalletrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateWalletRequest](elements_rest_schemas#elementscreatewalletrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2457,7 +2457,7 @@ Gets a specific  Wallet by Id.
 |----|----|----|
 |_vault_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_wallet_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2493,8 +2493,8 @@ Updates a  Wallet with the specified name or id.
 |----|----|----|
 |_vault_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_wallet_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateWalletRequest](elements_rest_schemas#elementsupdatewalletrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateWalletRequest](elements_rest_schemas#elementsupdatewalletrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2530,7 +2530,7 @@ Deletes a  Wallet with the specified id.
 |----|----|----|
 |_vault_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_wallet_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2565,7 +2565,7 @@ Gets a specific  Wallet by Id.
 |Argument|Type|Description|
 |----|----|----|
 |_wallet_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2598,7 +2598,7 @@ Gets a specific  Wallet by Id.
 |Argument|Type|Description|
 |----|----|----|
 |_application_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2631,8 +2631,8 @@ Gets a specific  Wallet by Id.
 |Argument|Type|Description|
 |----|----|----|
 |_application_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsCreateDeploymentRequest](elements_rest_schemas#elementscreatedeploymentrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateDeploymentRequest](elements_rest_schemas#elementscreatedeploymentrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2666,7 +2666,7 @@ Gets a specific  Wallet by Id.
 |----|----|----|
 |_application_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_deployment_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2700,7 +2700,7 @@ Gets a specific  Wallet by Id.
 |----|----|----|
 |_application_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_deployment_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2733,7 +2733,7 @@ Gets a specific  Wallet by Id.
 |Argument|Type|Description|
 |----|----|----|
 |_application_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2767,8 +2767,8 @@ Gets a specific  Wallet by Id.
 |----|----|----|
 |_application_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_version|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateDeploymentRequest](elements_rest_schemas#elementsupdatedeploymentrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateDeploymentRequest](elements_rest_schemas#elementsupdatedeploymentrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2802,9 +2802,9 @@ Generates API code for use on the client. Will generate Elements core if no appl
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCodegenRequest](elements_rest_schemas#elementscodegenrequest)|The body included in the the http request.|
-|_content_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The type of the body (this will be used by the mapper to convert the body input to the correct type).|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCodegenRequest](elements_rest_schemas#elementscodegenrequest)|The body to be included in the the http request.|
+|_content_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The type of the body (this will be used by the mapper to convert the body argument to the correct type).|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2841,7 +2841,7 @@ Searches all followers in the system and returning the metadata for all matches 
 |_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2878,7 +2878,7 @@ Searches all followers in the system and returning the metadata for all matches 
 |_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2913,8 +2913,8 @@ Supplying the follower object, this will store the information supplied in the b
 |Argument|Type|Description|
 |----|----|----|
 |_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsCreateFollowerRequest](elements_rest_schemas#elementscreatefollowerrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateFollowerRequest](elements_rest_schemas#elementscreatefollowerrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2948,7 +2948,7 @@ Supplying the follower object, this will store the information supplied in the b
 |----|----|----|
 |_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_profile_to_unfollow_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -2982,7 +2982,7 @@ Supplying the follower object, this will store the information supplied in the b
 |----|----|----|
 |_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_followed_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3017,7 +3017,7 @@ Gets a specific friend using the ID of the friend.
 |Argument|Type|Description|
 |----|----|----|
 |_friend_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3052,7 +3052,7 @@ Once a friend is deleted, re-creating a friend will set the friendship status to
 |Argument|Type|Description|
 |----|----|----|
 |_friend_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3089,7 +3089,7 @@ Searches all friends in the system and returning the metadata for all matches ag
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3128,7 +3128,7 @@ Searches all items and returns all matching items, filtered by the passed in sea
 |_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_category|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3162,8 +3162,8 @@ Supplying an item object, this will create a new item with a newly assigned uniq
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateItemRequest](elements_rest_schemas#elementscreateitemrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateItemRequest](elements_rest_schemas#elementscreateitemrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3198,7 +3198,7 @@ Looks up an item by the passed in identifier
 |Argument|Type|Description|
 |----|----|----|
 |_identifier|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3233,8 +3233,8 @@ Supplying an item, this will update the Item identified by the identifier in the
 |Argument|Type|Description|
 |----|----|----|
 |_identifier|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateItemRequest](elements_rest_schemas#elementsupdateitemrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateItemRequest](elements_rest_schemas#elementsupdateitemrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3266,8 +3266,8 @@ Supplying an item, this will update the Item identified by the identifier in the
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateGooglePlayIapReceipt](elements_rest_schemas#elementscreategoogleplayiapreceipt)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateGooglePlayIapReceipt](elements_rest_schemas#elementscreategoogleplayiapreceipt)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3299,8 +3299,8 @@ Supplying an item, this will update the Item identified by the identifier in the
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsBuildIndexRequest](elements_rest_schemas#elementsbuildindexrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsBuildIndexRequest](elements_rest_schemas#elementsbuildindexrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3334,7 +3334,7 @@ Supplying an item, this will update the Item identified by the identifier in the
 |----|----|----|
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3369,7 +3369,7 @@ Gets the first (primary) inventory item for the specified item
 |Argument|Type|Description|
 |----|----|----|
 |_inventory_item_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3404,8 +3404,8 @@ Updates an inventory item for the specified item
 |Argument|Type|Description|
 |----|----|----|
 |_inventory_item_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateInventoryItemRequest](elements_rest_schemas#elementsupdateinventoryitemrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateInventoryItemRequest](elements_rest_schemas#elementsupdateinventoryitemrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3440,7 +3440,7 @@ Delete the inventory item as identified by the given item name/id
 |Argument|Type|Description|
 |----|----|----|
 |_inventory_item_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3475,8 +3475,8 @@ Adjust the quantity of the first (primary) inventory item for the specified item
 |Argument|Type|Description|
 |----|----|----|
 |_inventory_item_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsAdvancedInventoryItemQuantityAdjustment](elements_rest_schemas#elementsadvancedinventoryitemquantityadjustment)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsAdvancedInventoryItemQuantityAdjustment](elements_rest_schemas#elementsadvancedinventoryitemquantityadjustment)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3514,7 +3514,7 @@ Searches all inventory items in the system and returns the metadata for all matc
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_user_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3548,8 +3548,8 @@ Create an inventory item for the specified item
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateAdvancedInventoryItemRequest](elements_rest_schemas#elementscreateadvancedinventoryitemrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateAdvancedInventoryItemRequest](elements_rest_schemas#elementscreateadvancedinventoryitemrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3588,7 +3588,7 @@ Searches all inventory items in the system and returns the metadata for all matc
 |_user_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3622,8 +3622,8 @@ Create an inventory item for the specified item
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateDistinctInventoryItemRequest](elements_rest_schemas#elementscreatedistinctinventoryitemrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateDistinctInventoryItemRequest](elements_rest_schemas#elementscreatedistinctinventoryitemrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3658,8 +3658,8 @@ Updates an inventory item for the specified item
 |Argument|Type|Description|
 |----|----|----|
 |_distinct_inventory_item_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateDistinctInventoryItemRequest](elements_rest_schemas#elementsupdatedistinctinventoryitemrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateDistinctInventoryItemRequest](elements_rest_schemas#elementsupdatedistinctinventoryitemrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3694,7 +3694,7 @@ Delete the inventory item as identified by the given item name/id
 |Argument|Type|Description|
 |----|----|----|
 |_distinct_inventory_item_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3729,7 +3729,7 @@ Gets the first (primary) inventory item for the specified item
 |Argument|Type|Description|
 |----|----|----|
 |_inventory_item_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3764,7 +3764,7 @@ Gets the first (primary) inventory item for the specified item
 |Argument|Type|Description|
 |----|----|----|
 |_inventory_item_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3799,8 +3799,8 @@ Updates an inventory item for the specified item
 |Argument|Type|Description|
 |----|----|----|
 |_inventory_item_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateInventoryItemRequest](elements_rest_schemas#elementsupdateinventoryitemrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateInventoryItemRequest](elements_rest_schemas#elementsupdateinventoryitemrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3835,7 +3835,7 @@ Delete the inventory item as identified by the given item name/id
 |Argument|Type|Description|
 |----|----|----|
 |_inventory_item_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3870,8 +3870,8 @@ Adjust the quantity of the first (primary) inventory item for the specified item
 |Argument|Type|Description|
 |----|----|----|
 |_inventory_item_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsSimpleInventoryItemQuantityAdjustment](elements_rest_schemas#elementssimpleinventoryitemquantityadjustment)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsSimpleInventoryItemQuantityAdjustment](elements_rest_schemas#elementssimpleinventoryitemquantityadjustment)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3909,7 +3909,7 @@ Searches all inventory items in the system and returns the metadata for all matc
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_user_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3943,8 +3943,8 @@ Create an inventory item for the specified item
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateSimpleInventoryItemRequest](elements_rest_schemas#elementscreatesimpleinventoryitemrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateSimpleInventoryItemRequest](elements_rest_schemas#elementscreatesimpleinventoryitemrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -3980,8 +3980,8 @@ Both phones from request and from DB are normalized and compared.
 |----|----|----|
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_body|[ElementsInviteViaPhonesRequest](elements_rest_schemas#elementsinviteviaphonesrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsInviteViaPhonesRequest](elements_rest_schemas#elementsinviteviaphonesrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4013,8 +4013,8 @@ Both phones from request and from DB are normalized and compared.
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4046,8 +4046,8 @@ Both phones from request and from DB are normalized and compared.
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateLargeObjectRequest](elements_rest_schemas#elementscreatelargeobjectrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateLargeObjectRequest](elements_rest_schemas#elementscreatelargeobjectrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4079,8 +4079,8 @@ Both phones from request and from DB are normalized and compared.
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateLargeObjectFromUrlRequest](elements_rest_schemas#elementscreatelargeobjectfromurlrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateLargeObjectFromUrlRequest](elements_rest_schemas#elementscreatelargeobjectfromurlrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4113,7 +4113,7 @@ Both phones from request and from DB are normalized and compared.
 |Argument|Type|Description|
 |----|----|----|
 |_large_object_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4146,8 +4146,8 @@ Both phones from request and from DB are normalized and compared.
 |Argument|Type|Description|
 |----|----|----|
 |_large_object_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateLargeObjectRequest](elements_rest_schemas#elementsupdatelargeobjectrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateLargeObjectRequest](elements_rest_schemas#elementsupdatelargeobjectrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4180,7 +4180,7 @@ Both phones from request and from DB are normalized and compared.
 |Argument|Type|Description|
 |----|----|----|
 |_large_object_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4213,9 +4213,9 @@ Both phones from request and from DB are normalized and compared.
 |Argument|Type|Description|
 |----|----|----|
 |_large_object_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The body included in the the http request.|
-|_content_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The type of the body (this will be used by the mapper to convert the body input to the correct type).|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The body to be included in the the http request.|
+|_content_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The type of the body (this will be used by the mapper to convert the body argument to the correct type).|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4252,7 +4252,7 @@ Performs a full-text search of all leaderboards known to the server.  As with ot
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4286,8 +4286,8 @@ Gets the metadata for a single leaderboard.  This may include more specific deta
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsLeaderboard](elements_rest_schemas#elementsleaderboard)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsLeaderboard](elements_rest_schemas#elementsleaderboard)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4322,7 +4322,7 @@ Gets the metadata for a single leaderboard.  This may include more specific deta
 |Argument|Type|Description|
 |----|----|----|
 |_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4357,8 +4357,8 @@ Performs an update to an existing leaderboard known to the server.
 |Argument|Type|Description|
 |----|----|----|
 |_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsLeaderboard](elements_rest_schemas#elementsleaderboard)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsLeaderboard](elements_rest_schemas#elementsleaderboard)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4393,7 +4393,7 @@ Deletes a specific leaderboard known to the server.
 |Argument|Type|Description|
 |----|----|----|
 |_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4429,7 +4429,7 @@ Gets the current Profile's rank among all players for the particular leaderboard
 |----|----|----|
 |_leaderboard_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Specifies the leaderboard name or ID.|
 |_leaderboard_epoch|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies the epoch for the leaderboard. If not provided, the current epoch will be used by default for epochal leaderboards. This value will be ignored for all-time leaderboards. Set this value to 0 to explicitly reference the current epoch (when applicable).|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4468,7 +4468,7 @@ Gets the current Profile's rank among friends for the particular leaderboard.
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of results to return in the page.|
 |_relative|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Indicates whether or not to fetch results in a relative fashion.|
 |_leaderboard_epoch|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies the epoch for the leaderboard. If no value is provided, the current epoch will befetched.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4507,7 +4507,7 @@ Gets the current Profile's rank among mutual followers for the particular leader
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of results to return in the page.|
 |_relative|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Indicates whether or not to fetch results in a relative fashion.|
 |_leaderboard_epoch|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies the epoch for the leaderboard. If no value is provided, the current epoch will befetched.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4542,8 +4542,8 @@ Posts a single score for the currently logged-in profile. Conceptually, this is 
 |Argument|Type|Description|
 |----|----|----|
 |_leaderboard_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name or id of the leaderboard.|
-|_body|[ElementsScore](elements_rest_schemas#elementsscore)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsScore](elements_rest_schemas#elementsscore)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4580,7 +4580,7 @@ Lists all matches available.  Under most circumstances, this will requires that 
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4614,8 +4614,8 @@ This method accepts an instance of Match, effectively requesting that the server
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsMatch](elements_rest_schemas#elementsmatch)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsMatch](elements_rest_schemas#elementsmatch)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4651,7 +4651,7 @@ Gets a specific match given the match's unique ID.  Additionally, it is possible
 |----|----|----|
 |_match_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_social_engine_long_poll_timeout|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum amount time the server will wait until a request returns a default set of data for long polling.  Specifying a zero will request that the server wait indefinitely until responding.  Though, the server may enforce a practical upper limit on the amount of time it takes to return.  Omitting this header will prompt the server to treat the request as a normal request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4686,7 +4686,7 @@ Deletes and permanently removes the Match fromt he server.  This effectively wil
 |Argument|Type|Description|
 |----|----|----|
 |_match_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4723,7 +4723,7 @@ Searches all metadata in the system and returning all matches against the given 
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4757,9 +4757,9 @@ Creates a new Metadata object with the provided details.
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateMetadataRequest](elements_rest_schemas#elementscreatemetadatarequest)|The body included in the the http request.|
-|_content_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The type of the body (this will be used by the mapper to convert the body input to the correct type).|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateMetadataRequest](elements_rest_schemas#elementscreatemetadatarequest)|The body to be included in the the http request.|
+|_content_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The type of the body (this will be used by the mapper to convert the body argument to the correct type).|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4794,7 +4794,7 @@ Gets a specific metadata object by name or id.
 |Argument|Type|Description|
 |----|----|----|
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4829,9 +4829,9 @@ Updates a specific metadata object by name or id.
 |Argument|Type|Description|
 |----|----|----|
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateMetadataRequest](elements_rest_schemas#elementsupdatemetadatarequest)|The body included in the the http request.|
-|_content_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The type of the body (this will be used by the mapper to convert the body input to the correct type).|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateMetadataRequest](elements_rest_schemas#elementsupdatemetadatarequest)|The body to be included in the the http request.|
+|_content_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The type of the body (this will be used by the mapper to convert the body argument to the correct type).|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4866,7 +4866,7 @@ Deletes a specific metadata object by name or id.
 |Argument|Type|Description|
 |----|----|----|
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4904,7 +4904,7 @@ Searches all missions in the system and returning a number of matches against th
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4938,8 +4938,8 @@ Supplying a mission object, this will create a new mission with a newly assigned
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsMission](elements_rest_schemas#elementsmission)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsMission](elements_rest_schemas#elementsmission)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -4974,7 +4974,7 @@ Looks up a mission by the passed in identifier
 |Argument|Type|Description|
 |----|----|----|
 |_mission_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5009,8 +5009,8 @@ Supplying a mission, this will update the Mission identified by the name or ID i
 |Argument|Type|Description|
 |----|----|----|
 |_mission_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsMission](elements_rest_schemas#elementsmission)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsMission](elements_rest_schemas#elementsmission)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5045,7 +5045,7 @@ Deletes a mission by the passed in identifier
 |Argument|Type|Description|
 |----|----|----|
 |_mission_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5079,7 +5079,7 @@ Gets the current Profile's rank among all players for the particular leaderboard
 
 |Argument|Type|Description|
 |----|----|----|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5113,8 +5113,8 @@ Supplying a progress object, this will create a new progress with a newly assign
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsProgress](elements_rest_schemas#elementsprogress)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsProgress](elements_rest_schemas#elementsprogress)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5149,7 +5149,7 @@ Deletes a progress by the passed in identifier
 |Argument|Type|Description|
 |----|----|----|
 |_progress_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5184,7 +5184,7 @@ Looks up a progress by the passed in identifier
 |Argument|Type|Description|
 |----|----|----|
 |_progress_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5219,8 +5219,8 @@ Supplying a progress, this will update the Progress identified by the ID in the 
 |Argument|Type|Description|
 |----|----|----|
 |_progress_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsProgress](elements_rest_schemas#elementsprogress)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsProgress](elements_rest_schemas#elementsprogress)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5253,7 +5253,7 @@ Supplying a progress, this will update the Progress identified by the ID in the 
 |Argument|Type|Description|
 |----|----|----|
 |_reward_issuance_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5289,7 +5289,7 @@ Supplying a progress, this will update the Progress identified by the ID in the 
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_states|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|( one of: ISSUED | REDEEMED).|
 |_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5322,7 +5322,7 @@ Supplying a progress, this will update the Progress identified by the ID in the 
 |Argument|Type|Description|
 |----|----|----|
 |_reward_issuance_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5354,9 +5354,9 @@ Supplying a progress, this will update the Progress identified by the ID in the 
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The body included in the the http request.|
-|_content_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The type of the body (this will be used by the mapper to convert the body input to the correct type).|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The body to be included in the the http request.|
+|_content_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The type of the body (this will be used by the mapper to convert the body argument to the correct type).|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5395,7 +5395,7 @@ Searches all schedules in the system and returning a number of matches against t
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5430,8 +5430,8 @@ Supplying a schedule object, this will create a new schedule with a newly assign
 |Argument|Type|Description|
 |----|----|----|
 |_schedule_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsCreateScheduleEventRequest](elements_rest_schemas#elementscreatescheduleeventrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateScheduleEventRequest](elements_rest_schemas#elementscreatescheduleeventrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5467,7 +5467,7 @@ Looks up a schedule by the passed in identifier
 |----|----|----|
 |_schedule_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_schedule_event_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5503,8 +5503,8 @@ Supplying a schedule, this will update the ScheduleEvent identified by the name 
 |----|----|----|
 |_schedule_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_schedule_event_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateScheduleEventRequest](elements_rest_schemas#elementsupdatescheduleeventrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateScheduleEventRequest](elements_rest_schemas#elementsupdatescheduleeventrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5540,7 +5540,7 @@ Deletes a schedule by the passed in identifier
 |----|----|----|
 |_schedule_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_schedule_event_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5578,7 +5578,7 @@ Fetches all current assignments to the currently logged-in profile.
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5616,7 +5616,7 @@ Searches all schedules in the system and returning a number of matches against t
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5650,8 +5650,8 @@ Supplying a schedule object, this will create a new schedule with a newly assign
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateScheduleRequest](elements_rest_schemas#elementscreateschedulerequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateScheduleRequest](elements_rest_schemas#elementscreateschedulerequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5686,7 +5686,7 @@ Looks up a schedule by the passed in identifier
 |Argument|Type|Description|
 |----|----|----|
 |_schedule_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5721,8 +5721,8 @@ Supplying a schedule, this will update the Schedule identified by the name or ID
 |Argument|Type|Description|
 |----|----|----|
 |_schedule_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateScheduleRequest](elements_rest_schemas#elementsupdateschedulerequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateScheduleRequest](elements_rest_schemas#elementsupdateschedulerequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5757,7 +5757,7 @@ Deletes a schedule by the passed in identifier
 |Argument|Type|Description|
 |----|----|----|
 |_schedule_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5791,8 +5791,8 @@ Supplying FCM registration token, this will create a new token based on the info
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsFCMRegistration](elements_rest_schemas#elementsfcmregistration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsFCMRegistration](elements_rest_schemas#elementsfcmregistration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5827,8 +5827,8 @@ Supplying FCM registration token, this will update the token string with the sup
 |Argument|Type|Description|
 |----|----|----|
 |_fcm_registration_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsFCMRegistration](elements_rest_schemas#elementsfcmregistration)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsFCMRegistration](elements_rest_schemas#elementsfcmregistration)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5861,7 +5861,7 @@ Supplying FCM registration token, this will update the token string with the sup
 |Argument|Type|Description|
 |----|----|----|
 |_fcm_registration_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5902,7 +5902,7 @@ Searches all users in the system and returning the metadata for all matches agai
 |_application|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_user|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5936,8 +5936,8 @@ Supplying the create profile request, this will update the profile with the new 
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateProfileRequest](elements_rest_schemas#elementscreateprofilerequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateProfileRequest](elements_rest_schemas#elementscreateprofilerequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -5972,8 +5972,8 @@ Supplying an update request will attempt to update the profile.  The call will r
 |Argument|Type|Description|
 |----|----|----|
 |_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateProfileRequest](elements_rest_schemas#elementsupdateprofilerequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateProfileRequest](elements_rest_schemas#elementsupdateprofilerequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6008,7 +6008,7 @@ Deletes and permanently removes the Profile from the server.  The server maykeep
 |Argument|Type|Description|
 |----|----|----|
 |_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6042,7 +6042,7 @@ This is a special endpoing which fetches the current Profile based on current au
 
 |Argument|Type|Description|
 |----|----|----|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6077,7 +6077,7 @@ Gets a specific profile by profile ID.
 |Argument|Type|Description|
 |----|----|----|
 |_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6110,8 +6110,8 @@ Gets a specific profile by profile ID.
 |Argument|Type|Description|
 |----|----|----|
 |_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateProfileImageRequest](elements_rest_schemas#elementsupdateprofileimagerequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateProfileImageRequest](elements_rest_schemas#elementsupdateprofileimagerequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6150,7 +6150,7 @@ Gets all save data documents available to the user.
 |_user_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6184,8 +6184,8 @@ Gets a single save data document.
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateSaveDataDocumentRequest](elements_rest_schemas#elementscreatesavedatadocumentrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateSaveDataDocumentRequest](elements_rest_schemas#elementscreatesavedatadocumentrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6220,8 +6220,8 @@ Gets a single save data document.
 |Argument|Type|Description|
 |----|----|----|
 |_save_data_document_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateSaveDataDocumentRequest](elements_rest_schemas#elementsupdatesavedatadocumentrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateSaveDataDocumentRequest](elements_rest_schemas#elementsupdatesavedatadocumentrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6254,7 +6254,7 @@ Gets a single save data document.
 |Argument|Type|Description|
 |----|----|----|
 |_save_data_document_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6290,7 +6290,7 @@ Gets a single save data document based on Profile ID and slot. This is a conveni
 |----|----|----|
 |_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_slot|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6325,7 +6325,7 @@ Gets a single save data document
 |Argument|Type|Description|
 |----|----|----|
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6361,7 +6361,7 @@ Gets a single save data document based on UserID and slot. This is a convenience
 |----|----|----|
 |_user_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_slot|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6397,7 +6397,7 @@ Gets a pagination of Metadata Specs for the given query.
 |----|----|----|
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6431,8 +6431,8 @@ Creates a new Metadata Spec definition.
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsCreateMetadataSpecRequest](elements_rest_schemas#elementscreatemetadataspecrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsCreateMetadataSpecRequest](elements_rest_schemas#elementscreatemetadataspecrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6467,8 +6467,8 @@ Updates a MetadataSpec with the specified id.
 |Argument|Type|Description|
 |----|----|----|
 |_metadata_spec_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUpdateMetadataSpecRequest](elements_rest_schemas#elementsupdatemetadataspecrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUpdateMetadataSpecRequest](elements_rest_schemas#elementsupdatemetadataspecrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6503,7 +6503,7 @@ Deletes a MetadataSpec with the specified id.
 |Argument|Type|Description|
 |----|----|----|
 |_metadata_spec_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6538,7 +6538,7 @@ Gets a specific Metadata Editor Schema backed by the supplied MetadataSpec by na
 |Argument|Type|Description|
 |----|----|----|
 |_metadata_spec_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6573,7 +6573,7 @@ Gets a specific JSON Schema backed by the supplied MetadataSpec by name.
 |Argument|Type|Description|
 |----|----|----|
 |_metadata_spec_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6608,7 +6608,7 @@ Gets a specific MetadataSpec by name or Id.
 |Argument|Type|Description|
 |----|----|----|
 |_metadata_spec_name_or_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6642,8 +6642,8 @@ Begins a session by accepting a mock session request.  The request must be made 
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsMockSessionRequest](elements_rest_schemas#elementsmocksessionrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsMockSessionRequest](elements_rest_schemas#elementsmocksessionrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6676,7 +6676,7 @@ Begins a session by accepting a mock session request.  The request must be made 
 |Argument|Type|Description|
 |----|----|----|
 |_session_secret|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6710,8 +6710,8 @@ Begins a session by accepting both the UserID and the Passoword.  Upon successfu
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsUsernamePasswordSessionRequest](elements_rest_schemas#elementsusernamepasswordsessionrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUsernamePasswordSessionRequest](elements_rest_schemas#elementsusernamepasswordsessionrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6745,7 +6745,7 @@ Performs the health check for the server. What this actually does is deployment 
 
 |Argument|Type|Description|
 |----|----|----|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6779,7 +6779,7 @@ Returns information about the current server version.  This should always return
 
 |Argument|Type|Description|
 |----|----|----|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6813,8 +6813,8 @@ Supplying the user create request object, this will create a new user.
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsUserCreateRequest](elements_rest_schemas#elementsusercreaterequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUserCreateRequest](elements_rest_schemas#elementsusercreaterequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6851,7 +6851,7 @@ Searches all users in the system and returning the metadata for all matches agai
 |_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_search|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6885,8 +6885,8 @@ Supplying the user object, this will update the user with the new information su
 
 |Argument|Type|Description|
 |----|----|----|
-|_body|[ElementsUserCreateRequest](elements_rest_schemas#elementsusercreaterequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUserCreateRequest](elements_rest_schemas#elementsusercreaterequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6921,7 +6921,7 @@ Gets a specific user by name, email, or unique user ID.
 |Argument|Type|Description|
 |----|----|----|
 |_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6956,7 +6956,7 @@ Deletes and permanently removes the user from the server.  The server may keep s
 |Argument|Type|Description|
 |----|----|----|
 |_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -6990,7 +6990,7 @@ A special endpoint used to get the current user for the request.  The current us
 
 |Argument|Type|Description|
 |----|----|----|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -7025,8 +7025,8 @@ Supplying the user object, this will update the user with the new information su
 |Argument|Type|Description|
 |----|----|----|
 |_user_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUserUpdateRequest](elements_rest_schemas#elementsuserupdaterequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUserUpdateRequest](elements_rest_schemas#elementsuserupdaterequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
@@ -7061,8 +7061,8 @@ Supplying the UserUpdatePasswordRequest, this will attempt to update the user's 
 |Argument|Type|Description|
 |----|----|----|
 |_user_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_body|[ElementsUserUpdatePasswordRequest](elements_rest_schemas#elementsuserupdatepasswordrequest)|The body included in the the http request.|
-|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function that will be executed when upon request completion.|
+|_body|[ElementsUserUpdatePasswordRequest](elements_rest_schemas#elementsuserupdatepasswordrequest)|The body to be included in the the http request.|
+|_callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function - with signature (status, data, request) - that will be executed upon request completion.|
 
 <br>
 
