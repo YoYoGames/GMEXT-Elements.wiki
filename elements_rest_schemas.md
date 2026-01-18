@@ -2,11 +2,15 @@
 
 # **Schemas**
 
-This module contains the structs used by the Elements extension.
+This module contains the schemas used by the Elements extension.
+
+> [!NOTE]
+>
+>  Structs don't have to be an instance of the given type to use them with the extension functions.
 
 ## Structs
 
-This module offers a collection of structs, which serve as custom data models for organizing and structuring data. Explore the provided structs to better understand the relationships between data elements and simplify your data manipulation tasks.
+The following schemas are used:
 
 * [ElementsMetadataSpecProperty](elements_rest_schemas#elementsmetadataspecproperty)
 * [ElementsMetadataSpec](elements_rest_schemas#elementsmetadataspec)
@@ -188,6 +192,7 @@ This module offers a collection of structs, which serve as custom data models fo
 * [ElementsUserUpdateRequest](elements_rest_schemas#elementsuserupdaterequest)
 * [ElementsUserUpdatePasswordRequest](elements_rest_schemas#elementsuserupdatepasswordrequest)
 * [ElementsErrorResponse](elements_rest_schemas#elementserrorresponse)
+* [ElementsRequest](elements_rest_schemas#elementsrequest)
 
 <br>
 
@@ -196,6 +201,10 @@ This module offers a collection of structs, which serve as custom data models fo
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsMetadataSpecProperty
+
+> **Elements Schema**: [MetadataSpecProperty](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/MetadataSpecProperty)
+
+This struct represents the updated list of properties.
 
 This struct is referenced by the following structs:
 
@@ -214,7 +223,7 @@ This struct is referenced by the following structs:
 |_required|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|True if the field is required.|
 |_placeholder|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The placeholder description when displaying in the editor.|
 |_default_value|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The default description, null if left unspecified.|
-|_properties|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsMetadataSpecProperty](elements_rest_schemas#elementsmetadataspecproperty)||
+|_properties|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsMetadataSpecProperty](elements_rest_schemas#elementsmetadataspecproperty)|The updated list of properties.|
 
 <br>
 
@@ -223,6 +232,18 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsMetadataSpec
+
+> **Elements Schema**: [MetadataSpec](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/MetadataSpec)
+
+This struct represents a Metadata Spec, which is a schema that describes what a metadata object should look like.
+
+See: [Metadata](https://namazustudios.com/docs/namazu-elements-core/features/schemas-and-metadata-specifications/)
+
+This struct is referenced by the following functions:
+
+* [elements_metadata_spec_get_metadata_spec](metadata#elements_metadata_spec_get_metadata_spec)
+* [elements_metadata_spec_create_metadata_spec](metadata#elements_metadata_spec_create_metadata_spec)
+* [elements_metadata_spec_update_metadata_spec](metadata#elements_metadata_spec_update_metadata_spec)
 
 This struct is referenced by the following structs:
 
@@ -251,6 +272,20 @@ This struct is referenced by the following structs:
 
 # ElementsItem
 
+> **Elements Schema**: [Item](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Item)
+
+This struct represents an item.
+
+Items are digital goods in the Elements database. These exist independent of [Applications](https://namazustudios.com/docs/namazu-elements-core/features/digital-goods/applications), so any application in your instance can interact with any item. Core APIs allow for the reading of items for sale.
+
+See: [Digital Goods](https://namazustudios.com/docs/namazu-elements-core/features/digital-goods/)
+
+This struct is referenced by the following functions:
+
+* [elements_item_create_item](item#elements_item_create_item)
+* [elements_item_get_item_by_identifier](item#elements_item_get_item_by_identifier)
+* [elements_item_update_item](item#elements_item_update_item)
+
 This struct is referenced by the following structs:
 
 * [ElementsRewardIssuance](elements_rest_schemas#elementsrewardissuance)
@@ -263,15 +298,15 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_category|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|This is a string representing the name of your item. It must be unique and have no spaces.|
+|_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|This is a string representing your item's display name.|
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|This is a string that serves as a description for your item. Client code may opt to show this directly to the user.|
+|_category|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Describes one of two particular inventory item values: [Fungible](https://namazustudios.com/docs/namazu-elements-core/features/digital-goods/#fungible-inventory-item) and [Distinct](https://namazustudios.com/docs/namazu-elements-core/features/digital-goods/#distinct-inventory-item).|
+|_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|In the database, the item will also have an `_id` field. This is automatically generated when the item is created and serves as an internal reference for that item.|
+|_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|You may include a list of tags, as strings. Tags are an easy way to search for groups of items or sort them in your applications.|
 |_metadata_spec|[ElementsMetadataSpec](elements_rest_schemas#elementsmetadataspec)|Represents a spec for metadata.|
-|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
-|_public_visible|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
+|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|Metadata is optional. It can be any number of named strings or integers. This can have many uses, for example secondary descriptions, asset paths, types, or any arbitrary values assigned to your item.|
+|_public_visible|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this item is publically visible.|
 
 <br>
 
@@ -280,6 +315,18 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsUser
+
+> **Elements Schema**: [User](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/User)
+
+This struct represents a user.
+
+See: [Users and Profiles](https://namazustudios.com/docs/namazu-elements-core/features/users-and-profiles/)
+
+This struct is referenced by the following functions:
+
+* [elements_user_get_user](user#elements_user_get_user)
+* [elements_user_get_current_user](user#elements_user_get_current_user)
+* [elements_user_update_user](user#elements_user_update_user)
 
 This struct is referenced by the following structs:
 
@@ -316,6 +363,18 @@ This struct is referenced by the following structs:
 
 # ElementsRewardIssuance
 
+> **Elements Schema**: [RewardIssuance](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/RewardIssuance)
+
+This struct represents a reward issuance.
+
+See: [Reward Issuance](https://namazustudios.com/docs/namazu-elements-core/features/reward-issuance/)
+
+This struct is referenced by the following functions:
+
+* [elements_ios_upload_apple_iap_receipt](ios#elements_ios_upload_apple_iap_receipt)
+* [elements_google_upload_google_play_iap_purchase](google#elements_google_upload_google_play_iap_purchase)
+* [elements_reward_issuance_get_reward_issuance](reward_issuance#elements_reward_issuance_get_reward_issuance)
+
 This struct is referenced by the following structs:
 
 * [ElementsProgress](elements_rest_schemas#elementsprogress)
@@ -347,16 +406,20 @@ This struct is referenced by the following structs:
 
 # ElementsCreateAppleIapReceipt
 
+> **Elements Schema**: [CreateAppleIapReceipt](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateAppleIapReceipt)
+
+This struct represents an Apple IAP receipt.
+
 This struct is referenced by the following functions:
 
-* [elements_upload_apple_iap_receipt](elements_rest_api#elements_upload_apple_iap_receipt)
+* [elements_ios_upload_apple_iap_receipt](ios#elements_ios_upload_apple_iap_receipt)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
 |_receipt_data|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The base64-encoded string of the raw IAP receipt.|
-|_create_apple_iap_receipt_environment|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_create_apple_iap_receipt_environment|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Allowed values: `"SANDBOX"`, `"PRODUCTION"`|
 
 <br>
 
@@ -365,6 +428,19 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsApplicationConfiguration
+
+> **Elements Schema**: [ApplicationConfiguration](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/ApplicationConfiguration)
+
+This struct represents an application configuration.
+
+Each application has its own set of application configurations, which includes the data connecting it to various services such as push notifications, Facebook, and more.
+
+See: [Application Configurations](https://namazustudios.com/docs/namazu-elements-core/features/applications/#h-application-configurations)
+
+This struct is referenced by the following functions:
+
+* [elements_application_update_product_bundle_for_application_configuration](application#elements_application_update_product_bundle_for_application_configuration)
+* [elements_application_update_product_bundle_for_application_configuration_1](application#elements_application_update_product_bundle_for_application_configuration_1)
 
 This struct is referenced by the following structs:
 
@@ -378,8 +454,8 @@ This struct is referenced by the following structs:
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The database assigned ID for the application configuration.|
 |_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The application-configuration specific unique ID. Unique per application per category.|
 |_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The fully-qualified Java type of ApplicationConfiguration.|
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)||
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The description of the application configuration.|
+|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)|The parent application.|
 
 <br>
 
@@ -388,6 +464,18 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsApplication
+
+> **Elements Schema**: [Application](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Application)
+
+This struct represents an application.
+
+See: [Applications](namazustudios.com/docs/namazu-elements-core/features/applications)
+
+This struct is referenced by the following functions:
+
+* [elements_application_create_application](application#elements_application_create_application)
+* [elements_application_get_application](application#elements_application_get_application)
+* [elements_application_update_application](application#elements_application_update_application)
 
 This struct is referenced by the following structs:
 
@@ -408,16 +496,16 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|This is the application's unique name.|
+|_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|This is the unique ID automatically assigned when the application is created.|
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|This string is the application's description.|
 |_git_branch|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_script_repo_url|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_http_documentation_url|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_http_documentation_ui_url|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 |_http_tunnel_endpoint_url|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_attributes|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
-|_application_configuration|[ElementsApplicationConfiguration](elements_rest_schemas#elementsapplicationconfiguration)||
+|_attributes|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The application's attributes.|
+|_application_configuration|[ElementsApplicationConfiguration](elements_rest_schemas#elementsapplicationconfiguration)|The application configuration.|
 
 <br>
 
@@ -427,14 +515,22 @@ This struct is referenced by the following structs:
 
 # ElementsPaginationApplicationConfiguration
 
+> **Elements Schema**: [PaginationApplicationConfiguration](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationApplicationConfiguration)
+
+This struct represents a pagination of Application Configurations.
+
+This struct is referenced by the following functions:
+
+* [elements_application_get_application_profiles](application#elements_application_get_application_profiles)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsApplicationConfiguration](elements_rest_schemas#elementsapplicationconfiguration)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the results.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsApplicationConfiguration](elements_rest_schemas#elementsapplicationconfiguration)|An array holding the elements in the pagination.|
 
 <br>
 
@@ -444,17 +540,21 @@ This struct is referenced by the following structs:
 
 # ElementsCreateApplicationRequest
 
+> **Elements Schema**: [CreateApplicationRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateApplicationRequest)
+
+This struct represents the request body for an application creation request.
+
 This struct is referenced by the following functions:
 
-* [elements_create_application](elements_rest_api#elements_create_application)
+* [elements_application_create_application](application#elements_application_create_application)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_attributes|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
+|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name to use for the application.|
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The application description.|
+|_attributes|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|Attributes to assign to the application.|
 
 <br>
 
@@ -464,14 +564,22 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationApplication
 
+> **Elements Schema**: [PaginationApplication](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationApplication)
+
+This struct represents a pagination of applications.
+
+This struct is referenced by the following functions:
+
+* [elements_application_get_applications](application#elements_application_get_applications)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsApplication](elements_rest_schemas#elementsapplication)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsApplication](elements_rest_schemas#elementsapplication)|An array of application structs.|
 
 <br>
 
@@ -481,17 +589,21 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateApplicationRequest
 
+> **Elements Schema**: [UpdateApplicationRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateApplicationRequest)
+
+This struct represents the request body for an application update request.
+
 This struct is referenced by the following functions:
 
-* [elements_update_application](elements_rest_api#elements_update_application)
+* [elements_application_update_application](application#elements_application_update_application)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_attributes|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
+|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The new name of the application.|
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The application description.|
+|_attributes|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The attributes of the application.|
 
 <br>
 
@@ -501,10 +613,15 @@ This struct is referenced by the following functions:
 
 # ElementsFacebookApplicationConfiguration
 
+> **Elements Schema**: [FacebookApplicationConfiguration](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/FacebookApplicationConfiguration)
+
+This struct represents a Facebook application configuration.
+
 This struct is referenced by the following functions:
 
-* [elements_create_facebook_application_configuration](elements_rest_api#elements_create_facebook_application_configuration)
-* [elements_update_facebook_application_configuration](elements_rest_api#elements_update_facebook_application_configuration)
+* [elements_application_create_facebook_application_configuration](application#elements_application_create_facebook_application_configuration)
+* [elements_application_get_facebook_application_configuration](application#elements_application_get_facebook_application_configuration)
+* [elements_application_update_facebook_application_configuration](application#elements_application_update_facebook_application_configuration)
 
 <br>
 
@@ -513,8 +630,8 @@ This struct is referenced by the following functions:
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The database assigned ID for the application configuration.|
 |_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The application-configuration specific unique ID. Unique per application per category.|
 |_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The fully-qualified Java type of ApplicationConfiguration.|
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)||
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The description of the application configuration.|
+|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)|The parent application.|
 |_application_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The AppID as it appears in the Facebook Developer Console|
 |_application_secret|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The App Secret as it appears in the Facebook Developer Console|
 |_builtin_application_permissions|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The set of built-in permissions connected clients will need to request.|
@@ -527,10 +644,15 @@ This struct is referenced by the following functions:
 
 # ElementsFirebaseApplicationConfiguration
 
+> **Elements Schema**: [FirebaseApplicationConfiguration](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/FirebaseApplicationConfiguration)
+
+This struct represents a Firebase application configuration.
+
 This struct is referenced by the following functions:
 
-* [elements_create_firebase_application_configuration](elements_rest_api#elements_create_firebase_application_configuration)
-* [elements_update_firebase_application_configuration](elements_rest_api#elements_update_firebase_application_configuration)
+* [elements_application_create_firebase_application_configuration](application#elements_application_create_firebase_application_configuration)
+* [elements_application_get_firebase_application_configuration](application#elements_application_get_firebase_application_configuration)
+* [elements_application_update_firebase_application_configuration](application#elements_application_update_firebase_application_configuration)
 
 <br>
 
@@ -539,8 +661,8 @@ This struct is referenced by the following functions:
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The database assigned ID for the application configuration.|
 |_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The application-configuration specific unique ID. Unique per application per category.|
 |_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The fully-qualified Java type of ApplicationConfiguration.|
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)||
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The description of the application configuration.|
+|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)|The parent application.|
 |_project_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The contents of the serviceAccountCredentials.json file.|
 |_service_account_credentials|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The contents of the serviceAccountCredentials.json file.|
 
@@ -551,6 +673,10 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsProductBundleReward
+
+> **Elements Schema**: [ProductBundleReward](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/ProductBundleReward)
+
+This struct represents a product bundle reward.
 
 This struct is referenced by the following structs:
 
@@ -571,10 +697,14 @@ This struct is referenced by the following structs:
 
 # ElementsProductBundle
 
+> **Elements Schema**: [ProductBundle](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/ProductBundle)
+
+This struct represents a product bundle.
+
 This struct is referenced by the following functions:
 
-* [elements_update_product_bundle_for_application_configuration](elements_rest_api#elements_update_product_bundle_for_application_configuration)
-* [elements_update_product_bundle_for_application_configuration_1](elements_rest_api#elements_update_product_bundle_for_application_configuration_1)
+* [elements_application_update_product_bundle_for_application_configuration](application#elements_application_update_product_bundle_for_application_configuration)
+* [elements_application_update_product_bundle_for_application_configuration_1](application#elements_application_update_product_bundle_for_application_configuration_1)
 
 This struct is referenced by the following structs:
 
@@ -600,10 +730,15 @@ This struct is referenced by the following structs:
 
 # ElementsGooglePlayApplicationConfiguration
 
+> **Elements Schema**: [GooglePlayApplicationConfiguration](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/GooglePlayApplicationConfiguration)
+
+This struct represents a Google Play application configuration.
+
 This struct is referenced by the following functions:
 
-* [elements_create_google_play_application_configuration](elements_rest_api#elements_create_google_play_application_configuration)
-* [elements_update_google_play_application_configuration](elements_rest_api#elements_update_google_play_application_configuration)
+* [elements_application_create_google_play_application_configuration](application#elements_application_create_google_play_application_configuration)
+* [elements_application_get_google_play_application_configuration](application#elements_application_get_google_play_application_configuration)
+* [elements_application_update_google_play_application_configuration](application#elements_application_update_google_play_application_configuration)
 
 <br>
 
@@ -612,10 +747,10 @@ This struct is referenced by the following functions:
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The database assigned ID for the application configuration.|
 |_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The application-configuration specific unique ID. Unique per application per category.|
 |_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The fully-qualified Java type of ApplicationConfiguration.|
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)||
-|_application_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_json_key|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The description of the application configuration.|
+|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)|The parent application.|
+|_application_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The application ID.|
+|_json_key|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The JSON key.|
 |_product_bundles|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProductBundle](elements_rest_schemas#elementsproductbundle)|The list of product bundles that may be rewarded upon successful IAP transactions.|
 
 <br>
@@ -626,10 +761,15 @@ This struct is referenced by the following functions:
 
 # ElementsIosApplicationConfiguration
 
+> **Elements Schema**: [IosApplicationConfiguration](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/IosApplicationConfiguration)
+
+This struct represents an iOS application configuration.
+
 This struct is referenced by the following functions:
 
-* [elements_create_ios_application_configuration](elements_rest_api#elements_create_ios_application_configuration)
-* [elements_update_ios_application_configuration](elements_rest_api#elements_update_ios_application_configuration)
+* [elements_application_create_ios_application_configuration](application#elements_application_create_ios_application_configuration)
+* [elements_application_get_ios_application_configuration](application#elements_application_get_ios_application_configuration)
+* [elements_application_update_ios_application_configuration](application#elements_application_update_ios_application_configuration)
 
 <br>
 
@@ -638,9 +778,9 @@ This struct is referenced by the following functions:
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The database assigned ID for the application configuration.|
 |_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The application-configuration specific unique ID. Unique per application per category.|
 |_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The fully-qualified Java type of ApplicationConfiguration.|
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)||
-|_application_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The description of the application configuration.|
+|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)|The parent application.|
+|_application_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The application ID.|
 |_product_bundles|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProductBundle](elements_rest_schemas#elementsproductbundle)|The list of product bundles that may be rewarded upon successful IAP transactions.|
 
 <br>
@@ -650,6 +790,12 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsElementServiceReference
+
+> **Elements Schema**: [ElementServiceReference](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/ElementServiceReference)
+
+This struct describes a custom implementation of a matchmaker.
+
+See: [Matchmaking – Comprehensive Guide](https://namazustudios.com/docs/namazu-elements-core/features/configuration/matchmaking/)
 
 This struct is referenced by the following structs:
 
@@ -672,6 +818,10 @@ This struct is referenced by the following structs:
 
 # ElementsCallbackDefinition
 
+> **Elements Schema**: [CallbackDefinition](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CallbackDefinition)
+
+This struct represents a callback definition.
+
 This struct is referenced by the following structs:
 
 * [ElementsMatchmakingApplicationConfiguration](elements_rest_schemas#elementsmatchmakingapplicationconfiguration)
@@ -691,10 +841,17 @@ This struct is referenced by the following structs:
 
 # ElementsMatchmakingApplicationConfiguration
 
+> **Elements Schema**: [MatchmakingApplicationConfiguration](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/MatchmakingApplicationConfiguration)
+
+This struct represents a matchmaking application configuration.
+
+See: [What a Matchmaking Configuration Does](https://namazustudios.com/docs/namazu-elements-core/features/configuration/matchmaking/#h-what-a-matchmaking-configuration-does)
+
 This struct is referenced by the following functions:
 
-* [elements_create_matchmaking_application_configuration](elements_rest_api#elements_create_matchmaking_application_configuration)
-* [elements_update_matchmaking_application_configuration](elements_rest_api#elements_update_matchmaking_application_configuration)
+* [elements_application_create_matchmaking_application_configuration](application#elements_application_create_matchmaking_application_configuration)
+* [elements_application_get_matchmaking_application_configuration](application#elements_application_get_matchmaking_application_configuration)
+* [elements_application_update_matchmaking_application_configuration](application#elements_application_update_matchmaking_application_configuration)
 
 <br>
 
@@ -703,8 +860,8 @@ This struct is referenced by the following functions:
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The database assigned ID for the application configuration.|
 |_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The application-configuration specific unique ID. Unique per application per category.|
 |_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The fully-qualified Java type of ApplicationConfiguration.|
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)||
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The description of the application configuration.|
+|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)|The parent application.|
 |_success|[ElementsCallbackDefinition](elements_rest_schemas#elementscallbackdefinition)|Defines a script method and a module to invoke.|
 |_matchmaker|[ElementsElementServiceReference](elements_rest_schemas#elementselementservicereference)|Describes the matchmaker (dev.getelements.elements.sdk.dao.Matchmaker) to use for this configuration.|
 |_max_profiles|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of profiles that can be matched in a single match.|
@@ -719,10 +876,15 @@ This struct is referenced by the following functions:
 
 # ElementsPSNApplicationConfiguration
 
+> **Elements Schema**: [PSNApplicationConfiguration](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PSNApplicationConfiguration)
+
+This struct represents a PSN application configuration.
+
 This struct is referenced by the following functions:
 
-* [elements_create_psn_application_configuration](elements_rest_api#elements_create_psn_application_configuration)
-* [elements_update_psn_application_configuration](elements_rest_api#elements_update_psn_application_configuration)
+* [elements_application_create_psn_application_configuration](application#elements_application_create_psn_application_configuration)
+* [elements_application_get_psn_application_configuration](application#elements_application_get_psn_application_configuration)
+* [elements_application_update_psn_application_configuration](application#elements_application_update_psn_application_configuration)
 
 <br>
 
@@ -731,10 +893,10 @@ This struct is referenced by the following functions:
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The database assigned ID for the application configuration.|
 |_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The application-configuration specific unique ID. Unique per application per category.|
 |_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The fully-qualified Java type of ApplicationConfiguration.|
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)||
-|_np_identifier|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_client_secret|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The description of the application configuration.|
+|_parent|[ElementsApplication](elements_rest_schemas#elementsapplication)|The parent application.|
+|_np_identifier|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The np identifier.|
+|_client_secret|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The client secret.|
 
 <br>
 
@@ -743,6 +905,16 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsAuthScheme
+
+> **Elements Schema**: [AuthScheme](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/AuthScheme)
+
+This struct represents an auth scheme.
+
+See: [Auth Schemes](https://namazustudios.com/docs/namazu-elements-core/user-authentication-sign-in/auth-schemes/auth-schemes/)
+
+This struct is referenced by the following functions:
+
+* [elements_auth_scheme_get_auth_scheme](auth#elements_auth_scheme_get_auth_scheme)
 
 This struct is referenced by the following structs:
 
@@ -770,6 +942,14 @@ This struct is referenced by the following structs:
 
 # ElementsCreateAuthSchemeResponse
 
+> **Elements Schema**: [CreateAuthSchemeResponse](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateAuthSchemeResponse)
+
+This struct represents an auth scheme response.
+
+This struct is referenced by the following functions:
+
+* [elements_auth_scheme_create_auth_scheme](auth#elements_auth_scheme_create_auth_scheme)
+
 <br>
 
 |Member|Type|Description|
@@ -786,16 +966,20 @@ This struct is referenced by the following structs:
 
 # ElementsCreateAuthSchemeRequest
 
+> **Elements Schema**: [CreateAuthSchemeRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateAuthSchemeRequest)
+
+This struct represents an auth scheme request.
+
 This struct is referenced by the following functions:
 
-* [elements_create_auth_scheme](elements_rest_api#elements_create_auth_scheme)
+* [elements_auth_scheme_create_auth_scheme](auth#elements_auth_scheme_create_auth_scheme)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
 |_audience|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The JWT audience for the scheme. Must be unique.|
-|_algorithm|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_algorithm|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Allowed values: `"RSA_256"`, `"RSA_384"`, `"RSA_512"`|
 |_user_level|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The highest permitted user level this particular scheme will authorize.|
 |_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A list of tags used to index the auth scheme.|
 |_allowed_issuers|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The list of issuers allowed to use this scheme.|
@@ -809,14 +993,22 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationAuthScheme
 
+> **Elements Schema**: [PaginationAuthScheme](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationAuthScheme)
+
+This struct represents a pagination of auth schemes.
+
+This struct is referenced by the following functions:
+
+* [elements_auth_scheme_get_auth_schemes](auth#elements_auth_scheme_get_auth_schemes)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsAuthScheme](elements_rest_schemas#elementsauthscheme)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsAuthScheme](elements_rest_schemas#elementsauthscheme)|An array holding structs representing the auth schemes.|
 
 <br>
 
@@ -825,6 +1017,14 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsUpdateAuthSchemeResponse
+
+> **Elements Schema**: [UpdateAuthSchemeResponse](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateAuthSchemeResponse)
+
+This struct represents an auth scheme update response.
+
+This struct is referenced by the following functions:
+
+* [elements_auth_scheme_update_auth_scheme](auth#elements_auth_scheme_update_auth_scheme)
 
 <br>
 
@@ -842,9 +1042,13 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateAuthSchemeRequest
 
+> **Elements Schema**: [UpdateAuthSchemeRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateAuthSchemeRequest)
+
+This struct represents the request body of an auth scheme update request.
+
 This struct is referenced by the following functions:
 
-* [elements_update_auth_scheme](elements_rest_api#elements_update_auth_scheme)
+* [elements_auth_scheme_update_auth_scheme](auth#elements_auth_scheme_update_auth_scheme)
 
 <br>
 
@@ -865,6 +1069,10 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsLargeObjectReference
+
+> **Elements Schema**: [LargeObjectReference](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/LargeObjectReference)
+
+This struct represents an Image object stored in EL large objects storage.
 
 This struct is referenced by the following structs:
 
@@ -888,6 +1096,21 @@ This struct is referenced by the following structs:
 
 # ElementsProfile
 
+> **Elements Schema**: [Profile](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Profile)
+
+This struct represents a profile.
+
+See: [Users and Profiles](https://namazustudios.com/docs/namazu-elements-core/features/users-and-profiles/)
+
+This struct is referenced by the following functions:
+
+* [elements_follower_get_follower](follower#elements_follower_get_follower)
+* [elements_profile_create_profile](profile#elements_profile_create_profile)
+* [elements_profile_update_profile](profile#elements_profile_update_profile)
+* [elements_profile_get_current_profile](profile#elements_profile_get_current_profile)
+* [elements_profile_get_profile](profile#elements_profile_get_profile)
+* [elements_profile_update_profile_image](profile#elements_profile_update_profile_image)
+
 This struct is referenced by the following structs:
 
 * [ElementsSession](elements_rest_schemas#elementssession)
@@ -908,7 +1131,7 @@ This struct is referenced by the following structs:
 |----|----|----|
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique ID of the profile itself.|
 |_user|[ElementsUser](elements_rest_schemas#elementsuser)|The User associated with this Profile.|
-|_application|[ElementsApplication](elements_rest_schemas#elementsapplication)||
+|_application|[ElementsApplication](elements_rest_schemas#elementsapplication)|The application.|
 |_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A non-unique display name for this profile.|
 |_image_url|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A URL to the image of the profile.  (ie the User's Avatar).|
 |_image_object|[ElementsLargeObjectReference](elements_rest_schemas#elementslargeobjectreference)|Image object stored in EL large objects storage.|
@@ -923,6 +1146,12 @@ This struct is referenced by the following structs:
 
 # ElementsSession
 
+> **Elements Schema**: [Session](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Session)
+
+This struct represents the Session object generated by the request.
+
+See: [Sessions](https://namazustudios.com/docs/namazu-elements-core/features/sessions/)
+
 This struct is referenced by the following structs:
 
 * [ElementsSessionCreation](elements_rest_schemas#elementssessioncreation)
@@ -933,9 +1162,9 @@ This struct is referenced by the following structs:
 |Member|Type|Description|
 |----|----|----|
 |_user|[ElementsUser](elements_rest_schemas#elementsuser)|The User associated with this Profile.|
-|_profile|[ElementsProfile](elements_rest_schemas#elementsprofile)||
-|_application|[ElementsApplication](elements_rest_schemas#elementsapplication)||
-|_expiry|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
+|_profile|[ElementsProfile](elements_rest_schemas#elementsprofile)|The ID of a Profile.|
+|_application|[ElementsApplication](elements_rest_schemas#elementsapplication)|The application.|
+|_expiry|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The expiry time of the session.|
 
 <br>
 
@@ -944,6 +1173,17 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsSessionCreation
+
+> **Elements Schema**: [SessionCreation](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/SessionCreation)
+
+This struct represents a session creation response.
+
+This struct is referenced by the following functions:
+
+* [elements_auth_create_oauth2_session](auth#elements_auth_create_oauth2_session)
+* [elements_auth_create_oidc_session](auth#elements_auth_create_oidc_session)
+* [elements_session_create_username_password_session](session#elements_session_create_username_password_session)
+* [elements_user_update_user_password](user#elements_user_update_user_password)
 
 <br>
 
@@ -960,9 +1200,13 @@ This struct is referenced by the following structs:
 
 # ElementsOAuth2SessionRequest
 
+> **Elements Schema**: [OAuth2SessionRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/OAuth2SessionRequest)
+
+This struct represents an OAuth2 session request.
+
 This struct is referenced by the following functions:
 
-* [elements_create_oauth2_session](elements_rest_api#elements_create_oauth2_session)
+* [elements_auth_create_oauth2_session](auth#elements_auth_create_oauth2_session)
 
 <br>
 
@@ -981,6 +1225,12 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsOAuth2RequestKeyValue
+
+> **Elements Schema**: [OAuth2RequestKeyValue](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/OAuth2RequestKeyValue)
+
+This struct represents a key-value pair in an OAuth2 auth scheme.
+
+See: [OAuth2 Auth Scheme Anatomy](https://namazustudios.com/docs/namazu-elements-core/user-authentication-sign-in/auth-schemes/oauth2/#h-oauth2-auth-scheme-anatomy)
 
 This struct is referenced by the following structs:
 
@@ -1002,6 +1252,16 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsOAuth2AuthScheme
+
+> **Elements Schema**: [OAuth2AuthScheme](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/OAuth2AuthScheme)
+
+This struct represents an OAuth2 auth scheme.
+
+See: [OAuth2 Auth Scheme Anatomy](https://namazustudios.com/docs/namazu-elements-core/user-authentication-sign-in/auth-schemes/oauth2/#h-oauth2-auth-scheme-anatomy)
+
+This struct is referenced by the following functions:
+
+* [elements_auth_scheme_get_auth_scheme_1](auth#elements_auth_scheme_get_auth_scheme_1)
 
 This struct is referenced by the following structs:
 
@@ -1027,6 +1287,17 @@ This struct is referenced by the following structs:
 
 # ElementsCreateOrUpdateOAuth2AuthSchemeResponse
 
+> **Elements Schema**: [CreateOrUpdateOAuth2AuthSchemeResponse](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateOrUpdateOAuth2AuthSchemeResponse)
+
+This struct represents the response to an auth scheme creation or update request.
+
+See: [OAuth2](https://namazustudios.com/docs/namazu-elements-core/user-authentication-sign-in/auth-schemes/oauth2)
+
+This struct is referenced by the following functions:
+
+* [elements_auth_scheme_create_auth_scheme_1](auth#elements_auth_scheme_create_auth_scheme_1)
+* [elements_auth_scheme_update_auth_scheme_1](auth#elements_auth_scheme_update_auth_scheme_1)
+
 <br>
 
 |Member|Type|Description|
@@ -1041,10 +1312,16 @@ This struct is referenced by the following structs:
 
 # ElementsCreateOrUpdateOAuth2AuthSchemeRequest
 
+> **Elements Schema**: [CreateOrUpdateOAuth2AuthSchemeRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateOrUpdateOAuth2AuthSchemeRequest)
+
+This struct represents an auth scheme creation or update request.
+
+See: [OAuth2 Auth Scheme Anatomy](https://namazustudios.com/docs/namazu-elements-core/user-authentication-sign-in/auth-schemes/oauth2/#h-oauth2-auth-scheme-anatomy)
+
 This struct is referenced by the following functions:
 
-* [elements_create_auth_scheme_1](elements_rest_api#elements_create_auth_scheme_1)
-* [elements_update_auth_scheme_1](elements_rest_api#elements_update_auth_scheme_1)
+* [elements_auth_scheme_create_auth_scheme_1](auth#elements_auth_scheme_create_auth_scheme_1)
+* [elements_auth_scheme_update_auth_scheme_1](auth#elements_auth_scheme_update_auth_scheme_1)
 
 <br>
 
@@ -1065,14 +1342,24 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationOAuth2AuthScheme
 
+> **Elements Schema**: [PaginationOAuth2AuthScheme](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationOAuth2AuthScheme)
+
+This struct represents a pagination of OAuth2 auth schemes.
+
+See: [OIDC](https://namazustudios.com/docs/namazu-elements-core/user-authentication-sign-in/auth-schemes/oidc/)
+
+This struct is referenced by the following functions:
+
+* [elements_auth_scheme_get_auth_schemes_1](auth#elements_auth_scheme_get_auth_schemes_1)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsOAuth2AuthScheme](elements_rest_schemas#elementsoauth2authscheme)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsOAuth2AuthScheme](elements_rest_schemas#elementsoauth2authscheme)|An array holding structs representing the auth schemes.|
 
 <br>
 
@@ -1082,9 +1369,15 @@ This struct is referenced by the following functions:
 
 # ElementsOidcSessionRequest
 
+> **Elements Schema**: [OidcSessionRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/OidcSessionRequest)
+
+This struct represents an OIDC session request.
+
+See: [OIDC](https://namazustudios.com/docs/namazu-elements-core/user-authentication-sign-in/auth-schemes/oidc/)
+
 This struct is referenced by the following functions:
 
-* [elements_create_oidc_session](elements_rest_api#elements_create_oidc_session)
+* [elements_auth_create_oidc_session](auth#elements_auth_create_oidc_session)
 
 <br>
 
@@ -1101,6 +1394,10 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsJWK
+
+> **Elements Schema**: [JWK](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/JWK)
+
+This struct holds a set of JWKs containing the keys required to validate JWT signatures.
 
 This struct is referenced by the following structs:
 
@@ -1126,6 +1423,16 @@ This struct is referenced by the following structs:
 
 # ElementsOidcAuthScheme
 
+> **Elements Schema**: [OidcAuthScheme](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/OidcAuthScheme)
+
+This struct represents an OIDC auth scheme.
+
+See: [OIDC](https://namazustudios.com/docs/namazu-elements-core/user-authentication-sign-in/auth-schemes/oidc/)
+
+This struct is referenced by the following functions:
+
+* [elements_auth_scheme_get_auth_scheme_2](auth#elements_auth_scheme_get_auth_scheme_2)
+
 This struct is referenced by the following structs:
 
 * [ElementsCreateOrUpdateOidcAuthSchemeResponse](elements_rest_schemas#elementscreateorupdateoidcauthschemeresponse)
@@ -1150,6 +1457,17 @@ This struct is referenced by the following structs:
 
 # ElementsCreateOrUpdateOidcAuthSchemeResponse
 
+> **Elements Schema**: [CreateOrUpdateOidcAuthSchemeResponse](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateOrUpdateOidcAuthSchemeResponse)
+
+This struct represents an OIDC auth scheme response.
+
+See: [OIDC](https://namazustudios.com/docs/namazu-elements-core/user-authentication-sign-in/auth-schemes/oidc/)
+
+This struct is referenced by the following functions:
+
+* [elements_auth_scheme_create_auth_scheme_2](auth#elements_auth_scheme_create_auth_scheme_2)
+* [elements_auth_scheme_update_auth_scheme_2](auth#elements_auth_scheme_update_auth_scheme_2)
+
 <br>
 
 |Member|Type|Description|
@@ -1164,10 +1482,16 @@ This struct is referenced by the following structs:
 
 # ElementsCreateOrUpdateOidcAuthSchemeRequest
 
+> **Elements Schema**: [CreateOrUpdateOidcAuthSchemeRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateOrUpdateOidcAuthSchemeRequest)
+
+This struct represents an OIDC auth scheme request.
+
+See: [OIDC](https://namazustudios.com/docs/namazu-elements-core/user-authentication-sign-in/auth-schemes/oidc/)
+
 This struct is referenced by the following functions:
 
-* [elements_create_auth_scheme_2](elements_rest_api#elements_create_auth_scheme_2)
-* [elements_update_auth_scheme_2](elements_rest_api#elements_update_auth_scheme_2)
+* [elements_auth_scheme_create_auth_scheme_2](auth#elements_auth_scheme_create_auth_scheme_2)
+* [elements_auth_scheme_update_auth_scheme_2](auth#elements_auth_scheme_update_auth_scheme_2)
 
 <br>
 
@@ -1187,14 +1511,24 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationOidcAuthScheme
 
+> **Elements Schema**: [PaginationOidcAuthScheme](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationOidcAuthScheme)
+
+This struct represents a pagination of OIDC auth schemes.
+
+See: [OIDC](https://namazustudios.com/docs/namazu-elements-core/user-authentication-sign-in/auth-schemes/oidc/)
+
+This struct is referenced by the following functions:
+
+* [elements_auth_scheme_get_auth_schemes_2](auth#elements_auth_scheme_get_auth_schemes_2)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsOidcAuthScheme](elements_rest_schemas#elementsoidcauthscheme)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsOidcAuthScheme](elements_rest_schemas#elementsoidcauthscheme)|An array holding structs representing the auth schemes.|
 
 <br>
 
@@ -1203,6 +1537,12 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsVaultKey
+
+> **Elements Schema**: [VaultKey](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/VaultKey)
+
+This struct contains information on a vault key.
+
+See: [Vaults](https://namazustudios.com/docs/namazu-elements-core/features/web3/vaults/)
 
 This struct is referenced by the following structs:
 
@@ -1225,6 +1565,18 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsVault
+
+> **Elements Schema**: [Vault](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Vault)
+
+This struct represents a vault.
+
+See: [Vaults](https://namazustudios.com/docs/namazu-elements-core/features/web3/vaults/)
+
+This struct is referenced by the following functions:
+
+* [elements_blockchain_create_vault](blockchain#elements_blockchain_create_vault)
+* [elements_blockchain_get_vault](blockchain#elements_blockchain_get_vault)
+* [elements_blockchain_update_vault](blockchain#elements_blockchain_update_vault)
 
 This struct is referenced by the following structs:
 
@@ -1249,6 +1601,18 @@ This struct is referenced by the following structs:
 
 # ElementsSmartContract
 
+> **Elements Schema**: [SmartContract](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/SmartContract)
+
+This struct represents a smart contract.
+
+See: [Smart Contracts](https://namazustudios.com/docs/namazu-elements-core/features/web3/smart-contracts/smart-contracts/)
+
+This struct is referenced by the following functions:
+
+* [elements_blockchain_create_smart_contract](blockchain#elements_blockchain_create_smart_contract)
+* [elements_blockchain_get_smart_contract](blockchain#elements_blockchain_get_smart_contract)
+* [elements_blockchain_update_smart_contract](blockchain#elements_blockchain_update_smart_contract)
+
 This struct is referenced by the following structs:
 
 * [ElementsPaginationSmartContract](elements_rest_schemas#elementspaginationsmartcontract)
@@ -1261,7 +1625,7 @@ This struct is referenced by the following structs:
 |_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique symbolic name of the smart contract.|
 |_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name given to this contract for display purposes.|
 |_addresses|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The addresses of the contract from the blockchain. Depending on the network or protocol this may have several meanings. For example, this may be the script has for the Ethereum network.|
-|_vault|[ElementsVault](elements_rest_schemas#elementsvault)||
+|_vault|[ElementsVault](elements_rest_schemas#elementsvault)|Reference to the [Omni Vault](https://namazustudios.com/docs/namazu-elements-core/features/web3/smart-contracts/smart-contracts/vaults) which Elements will use to operate against the contract.|
 |_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|Any metadata for this contract.|
 
 <br>
@@ -1272,11 +1636,17 @@ This struct is referenced by the following structs:
 
 # ElementsSmartContractAddress
 
+> **Elements Schema**: [SmartContractAddress](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/SmartContractAddress)
+
+This struct holds a smart contract address.
+
+See: [Smart Contract Addresses](https://namazustudios.com/docs/namazu-elements-core/features/web3/smart-contracts/smart-contracts/#h-smart-contract-addresses)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_address|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_address|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Each Blockchain API has specific requirements for addresses. Though some chains refer to a smart contract as having an address, this is not universally true across all chains. Elements uses the term "address" to refer to the singular identifier of a particular contract.|
 
 <br>
 
@@ -1286,9 +1656,15 @@ This struct is referenced by the following structs:
 
 # ElementsCreateSmartContractRequest
 
+> **Elements Schema**: [CreateSmartContractRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateSmartContractRequest)
+
+This struct represents a smart contract creation request.
+
+See: [Smart Contracts](https://namazustudios.com/docs/namazu-elements-core/features/web3/smart-contracts/smart-contracts/)
+
 This struct is referenced by the following functions:
 
-* [elements_create_smart_contract](elements_rest_api#elements_create_smart_contract)
+* [elements_blockchain_create_smart_contract](blockchain#elements_blockchain_create_smart_contract)
 
 <br>
 
@@ -1308,14 +1684,24 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationSmartContract
 
+> **Elements Schema**: [PaginationSmartContract](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationSmartContract)
+
+This struct represents a pagination of smart contracts.
+
+See: [Smart Contracts](https://namazustudios.com/docs/namazu-elements-core/features/web3/smart-contracts/smart-contracts/)
+
+This struct is referenced by the following functions:
+
+* [elements_blockchain_get_smart_contracts](blockchain#elements_blockchain_get_smart_contracts)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsSmartContract](elements_rest_schemas#elementssmartcontract)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsSmartContract](elements_rest_schemas#elementssmartcontract)|An array holding structs representing the auth schemes.|
 
 <br>
 
@@ -1325,9 +1711,15 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateSmartContractRequest
 
+> **Elements Schema**: [UpdateSmartContractRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateSmartContractRequest)
+
+This struct represents a request for a smart contract update.
+
+See: [Smart Contracts](https://namazustudios.com/docs/namazu-elements-core/features/web3/smart-contracts/smart-contracts/)
+
 This struct is referenced by the following functions:
 
-* [elements_update_smart_contract](elements_rest_api#elements_update_smart_contract)
+* [elements_blockchain_update_smart_contract](blockchain#elements_blockchain_update_smart_contract)
 
 <br>
 
@@ -1347,9 +1739,15 @@ This struct is referenced by the following functions:
 
 # ElementsCreateVaultRequest
 
+> **Elements Schema**: [CreateVaultRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateVaultRequest)
+
+This struct represents a vault creation request.
+
+See: [Vaults](https://namazustudios.com/docs/namazu-elements-core/features/web3/vaults/)
+
 This struct is referenced by the following functions:
 
-* [elements_create_vault](elements_rest_api#elements_create_vault)
+* [elements_blockchain_create_vault](blockchain#elements_blockchain_create_vault)
 
 <br>
 
@@ -1368,14 +1766,22 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationVault
 
+> **Elements Schema**: [PaginationVault](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationVault)
+
+This struct holds a pagination of vaults.
+
+This struct is referenced by the following functions:
+
+* [elements_blockchain_get_vaults](blockchain#elements_blockchain_get_vaults)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsVault](elements_rest_schemas#elementsvault)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsVault](elements_rest_schemas#elementsvault)|An array holding structs representing the vaults.|
 
 <br>
 
@@ -1385,9 +1791,15 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateVaultRequest
 
+> **Elements Schema**: [UpdateVaultRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateVaultRequest)
+
+This struct represents a vault update request.
+
+See: [Vaults](https://namazustudios.com/docs/namazu-elements-core/features/web3/vaults/)
+
 This struct is referenced by the following functions:
 
-* [elements_update_vault](elements_rest_api#elements_update_vault)
+* [elements_blockchain_update_vault](blockchain#elements_blockchain_update_vault)
 
 <br>
 
@@ -1405,6 +1817,12 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsWalletAccount
+
+> **Elements Schema**: [WalletAccount](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/WalletAccount)
+
+This struct represents a wallet account.
+
+See: [Wallets](https://namazustudios.com/docs/namazu-elements-core/features/web3/wallets/)
 
 This struct is referenced by the following structs:
 
@@ -1426,6 +1844,19 @@ This struct is referenced by the following structs:
 
 # ElementsWallet
 
+> **Elements Schema**: [Wallet](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Wallet)
+
+This struct represents a wallet.
+
+See: [Wallets](https://namazustudios.com/docs/namazu-elements-core/features/web3/wallets/)
+
+This struct is referenced by the following functions:
+
+* [elements_blockchain_create_wallet](blockchain#elements_blockchain_create_wallet)
+* [elements_blockchain_get_wallet](blockchain#elements_blockchain_get_wallet)
+* [elements_blockchain_update_wallet](blockchain#elements_blockchain_update_wallet)
+* [elements_blockchain_get_wallet_1](blockchain#elements_blockchain_get_wallet_1)
+
 This struct is referenced by the following structs:
 
 * [ElementsPaginationWallet](elements_rest_schemas#elementspaginationwallet)
@@ -1436,7 +1867,7 @@ This struct is referenced by the following structs:
 |----|----|----|
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The system assigned unique id of the wallet.|
 |_user|[ElementsUser](elements_rest_schemas#elementsuser)|The User associated with this Profile.|
-|_vault|[ElementsVault](elements_rest_schemas#elementsvault)||
+|_vault|[ElementsVault](elements_rest_schemas#elementsvault)|The Vault which owns the Wallet.|
 |_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name given to this wallet.|
 |_api|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The protocol used wiht this wallet.|
 |_networks|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The networks associated with this wallet.|
@@ -1450,6 +1881,12 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsCreateWalletRequestAccount
+
+> **Elements Schema**: [CreateWalletRequestAccount](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateWalletRequestAccount)
+
+This structs specifies a Custodial Wallet Account Creating a Wallet.
+
+See: [Wallets](https://namazustudios.com/docs/namazu-elements-core/features/web3/wallets/)
 
 This struct is referenced by the following structs:
 
@@ -1471,9 +1908,15 @@ This struct is referenced by the following structs:
 
 # ElementsCreateWalletRequest
 
+> **Elements Schema**: [CreateWalletRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateWalletRequest)
+
+This structs represents a request to create a new custodial wallet.
+
+See: [Wallets](https://namazustudios.com/docs/namazu-elements-core/features/web3/wallets/)
+
 This struct is referenced by the following functions:
 
-* [elements_create_wallet](elements_rest_api#elements_create_wallet)
+* [elements_blockchain_create_wallet](blockchain#elements_blockchain_create_wallet)
 
 <br>
 
@@ -1482,7 +1925,7 @@ This struct is referenced by the following functions:
 |_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A user-defined name for the wallet. This is used simply for the user's reference and has no bearing  onthe wallet's functionality.|
 |_api|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The protocol of this wallet. Once set, this cannot be unset.|
 |_networks|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The networks associated with this wallet. All must support the Wallet's protocol.|
-|_accounts|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsCreateWalletRequestAccount](elements_rest_schemas#elementscreatewalletrequestaccount)||
+|_accounts|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsCreateWalletRequestAccount](elements_rest_schemas#elementscreatewalletrequestaccount)|Specifies a custodial wallet account creating a wallet.|
 |_preferred_account|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The default identity. Must not be larger than the count of identities.|
 
 <br>
@@ -1493,14 +1936,24 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationWallet
 
+> **Elements Schema**: [PaginationWallet](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationWallet)
+
+This struct contains a pagination of wallets.
+
+See: [Wallets](https://namazustudios.com/docs/namazu-elements-core/features/web3/wallets/)
+
+This struct is referenced by the following functions:
+
+* [elements_blockchain_get_wallets](blockchain#elements_blockchain_get_wallets)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsWallet](elements_rest_schemas#elementswallet)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsWallet](elements_rest_schemas#elementswallet)|An array holding structs representing the wallets.|
 
 <br>
 
@@ -1510,9 +1963,15 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateWalletRequest
 
+> **Elements Schema**: [UpdateWalletRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateWalletRequest)
+
+This struct represents a request to update a wallet.
+
+See: [Wallets](https://namazustudios.com/docs/namazu-elements-core/features/web3/wallets/)
+
 This struct is referenced by the following functions:
 
-* [elements_update_wallet](elements_rest_api#elements_update_wallet)
+* [elements_blockchain_update_wallet](blockchain#elements_blockchain_update_wallet)
 
 <br>
 
@@ -1530,6 +1989,17 @@ This struct is referenced by the following functions:
 
 # ElementsDeployment
 
+> **Elements Schema**: [Deployment](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Deployment)
+
+This struct represents a deployment.
+
+This struct is referenced by the following functions:
+
+* [elements_deployment_create_new_deployment](deployment#elements_deployment_create_new_deployment)
+* [elements_deployment_get_deployment](deployment#elements_deployment_get_deployment)
+* [elements_deployment_get_current_deployment](deployment#elements_deployment_get_current_deployment)
+* [elements_deployment_update_deployment](deployment#elements_deployment_update_deployment)
+
 This struct is referenced by the following structs:
 
 * [ElementsPaginationDeployment](elements_rest_schemas#elementspaginationdeployment)
@@ -1541,7 +2011,7 @@ This struct is referenced by the following structs:
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique ID of the deployment itself.|
 |_version|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The deployment version. Allows for overriding versions with new content.|
 |_revision|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The revision that this deployment points to.|
-|_application|[ElementsApplication](elements_rest_schemas#elementsapplication)||
+|_application|[ElementsApplication](elements_rest_schemas#elementsapplication)|The application this deployment is for.|
 
 <br>
 
@@ -1551,16 +2021,20 @@ This struct is referenced by the following structs:
 
 # ElementsCreateDeploymentRequest
 
+> **Elements Schema**: [CreateDeploymentRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateDeploymentRequest)
+
+This struct represents a request for a new deployment.
+
 This struct is referenced by the following functions:
 
-* [elements_create_new_deployment](elements_rest_api#elements_create_new_deployment)
+* [elements_deployment_create_new_deployment](deployment#elements_deployment_create_new_deployment)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_version|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_revision|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_version|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The deployment version.|
+|_revision|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The revision.|
 
 <br>
 
@@ -1570,14 +2044,22 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationDeployment
 
+> **Elements Schema**: [PaginationDeployment](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationDeployment)
+
+This struct contains a pagination of deployments.
+
+This struct is referenced by the following functions:
+
+* [elements_deployment_get_deployments](deployment#elements_deployment_get_deployments)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsDeployment](elements_rest_schemas#elementsdeployment)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsDeployment](elements_rest_schemas#elementsdeployment)|An array holding structs representing the deployments.|
 
 <br>
 
@@ -1587,15 +2069,19 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateDeploymentRequest
 
+> **Elements Schema**: [UpdateDeploymentRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateDeploymentRequest)
+
+This struct represents a request to update a deployment.
+
 This struct is referenced by the following functions:
 
-* [elements_update_deployment](elements_rest_api#elements_update_deployment)
+* [elements_deployment_update_deployment](deployment#elements_deployment_update_deployment)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_revision|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_revision|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The revision.|
 
 <br>
 
@@ -1605,9 +2091,13 @@ This struct is referenced by the following functions:
 
 # ElementsCodegenRequest
 
+> **Elements Schema**: [CodegenRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CodegenRequest)
+
+This struct represents a code generation request.
+
 This struct is referenced by the following functions:
 
-* [elements_generate_code](elements_rest_api#elements_generate_code)
+* [elements_codegen_generate_code](codegen#elements_codegen_generate_code)
 
 <br>
 
@@ -1626,15 +2116,19 @@ This struct is referenced by the following functions:
 
 # ElementsFilterRegistration
 
+> **Elements Schema**: [FilterRegistration](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/FilterRegistration)
+
+This struct represents a filter registration.
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_servlet_name_mappings|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_url_pattern_mappings|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_class_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_init_parameters|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
+|_servlet_name_mappings|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|An array of servlet name mappings.|
+|_url_pattern_mappings|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|An array of URL pattern mappings.|
+|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The filter name.|
+|_class_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The class name.|
+|_init_parameters|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The init parameters.|
 
 <br>
 
@@ -1644,6 +2138,10 @@ This struct is referenced by the following functions:
 
 # ElementsTaglibDescriptor
 
+> **Elements Schema**: [TaglibDescriptor](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/TaglibDescriptor)
+
+This struct represents a tag library descriptor.
+
 This struct is referenced by the following structs:
 
 * [ElementsJspConfigDescriptor](elements_rest_schemas#elementsjspconfigdescriptor)
@@ -1652,8 +2150,8 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_taglib_uri|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_taglib_location|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_taglib_uri|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The tag lib URI.|
+|_taglib_location|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The tag lib location.|
 
 <br>
 
@@ -1662,6 +2160,10 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsJspPropertyGroupDescriptor
+
+> **Elements Schema**: [JspPropertyGroupDescriptor](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/JspPropertyGroupDescriptor)
+
+This struct represents a JSP property group descriptor.
 
 This struct is referenced by the following structs:
 
@@ -1693,6 +2195,10 @@ This struct is referenced by the following structs:
 
 # ElementsJspConfigDescriptor
 
+> **Elements Schema**: [JspConfigDescriptor](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/JspConfigDescriptor)
+
+This struct represents a JSP configuration descriptor.
+
 This struct is referenced by the following structs:
 
 * [ElementsServletContext](elements_rest_schemas#elementsservletcontext)
@@ -1701,8 +2207,8 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_taglibs|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsTaglibDescriptor](elements_rest_schemas#elementstaglibdescriptor)||
-|_jsp_property_groups|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsJspPropertyGroupDescriptor](elements_rest_schemas#elementsjsppropertygroupdescriptor)||
+|_taglibs|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsTaglibDescriptor](elements_rest_schemas#elementstaglibdescriptor)|The tag library descriptors.|
+|_jsp_property_groups|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsJspPropertyGroupDescriptor](elements_rest_schemas#elementsjsppropertygroupdescriptor)|The JSP property group descriptors.|
 
 <br>
 
@@ -1711,6 +2217,8 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsSessionCookieConfig
+
+> **Elements Schema**: [SessionCookieConfig](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/SessionCookieConfig)
 
 This struct is referenced by the following structs:
 
@@ -1736,6 +2244,8 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsServletContext
+
+> **Elements Schema**: [ServletContext](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/ServletContext)
 
 This struct is referenced by the following structs:
 
@@ -1775,6 +2285,8 @@ This struct is referenced by the following structs:
 
 # ElementsServletConfig
 
+> **Elements Schema**: [ServletConfig](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/ServletConfig)
+
 <br>
 
 |Member|Type|Description|
@@ -1790,6 +2302,8 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsServletRegistration
+
+> **Elements Schema**: [ServletRegistration](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/ServletRegistration)
 
 <br>
 
@@ -1809,14 +2323,24 @@ This struct is referenced by the following structs:
 
 # ElementsPaginationProfile
 
+> **Elements Schema**: [PaginationProfile](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationProfile)
+
+This struct contains a pagination of profiles.
+
+This struct is referenced by the following functions:
+
+* [elements_followee_get_followers](follower#elements_followee_get_followers)
+* [elements_profile_get_profiles](profile#elements_profile_get_profiles)
+* [elements_follower_get_followers_1](follower#elements_follower_get_followers_1)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProfile](elements_rest_schemas#elementsprofile)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProfile](elements_rest_schemas#elementsprofile)|An array holding structs representing profiles.|
 
 <br>
 
@@ -1826,9 +2350,13 @@ This struct is referenced by the following structs:
 
 # ElementsCreateFollowerRequest
 
+> **Elements Schema**: [CreateFollowerRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateFollowerRequest)
+
+This struct represents a request to create a follower.
+
 This struct is referenced by the following functions:
 
-* [elements_create_follower](elements_rest_api#elements_create_follower)
+* [elements_follower_create_follower](follower#elements_follower_create_follower)
 
 <br>
 
@@ -1843,6 +2371,14 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsFriend
+
+> **Elements Schema**: [Friend](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Friend)
+
+This struct represents a player's friend. This includes the basic information of the friend as well as the friendship type, profiles he or she has across games, ...
+
+This struct is referenced by the following functions:
+
+* [elements_friend_get_friend](friend#elements_friend_get_friend)
 
 This struct is referenced by the following structs:
 
@@ -1865,14 +2401,22 @@ This struct is referenced by the following structs:
 
 # ElementsPaginationFriend
 
+> **Elements Schema**: [PaginationFriend](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationFriend)
+
+This struct contains a pagination of friends.
+
+This struct is referenced by the following functions:
+
+* [elements_friend_get_friends](friend#elements_friend_get_friends)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsFriend](elements_rest_schemas#elementsfriend)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsFriend](elements_rest_schemas#elementsfriend)|An array holding structs representing friends.|
 
 <br>
 
@@ -1882,23 +2426,27 @@ This struct is referenced by the following structs:
 
 # ElementsCreateItemRequest
 
+> **Elements Schema**: [CreateItemRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateItemRequest)
+
+This struct represents an item creation request.
+
 This struct is referenced by the following functions:
 
-* [elements_create_item](elements_rest_api#elements_create_item)
+* [elements_item_create_item](item#elements_item_create_item)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_category|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_metadata_spec_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
-|_public_visible|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_metadata_spec|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the item.|
+|_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The display name of the item.|
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The item's description.|
+|_category|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The item category, Allowed values: `"FUNGIBLE"`, `"DISTINCT"`|
+|_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The item's tags.|
+|_metadata_spec_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The ID of the metadata spec.|
+|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The item metadata.|
+|_public_visible|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this item is publically visible.|
+|_metadata_spec|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The metadata spec.|
 
 <br>
 
@@ -1908,14 +2456,22 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationItem
 
+> **Elements Schema**: [PaginationItem](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationItem)
+
+This struct contains a pagination of items.
+
+This struct is referenced by the following functions:
+
+* [elements_item_get_items](item#elements_item_get_items)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsItem](elements_rest_schemas#elementsitem)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsItem](elements_rest_schemas#elementsitem)|An array holding structs representing friends.|
 
 <br>
 
@@ -1925,21 +2481,25 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateItemRequest
 
+> **Elements Schema**: [UpdateItemRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateItemRequest)
+
+This struct represents an update item request.
+
 This struct is referenced by the following functions:
 
-* [elements_update_item](elements_rest_api#elements_update_item)
+* [elements_item_update_item](item#elements_item_update_item)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the item.|
+|_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The display name of the item.|
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The item's description.|
+|_tags|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The item's tags.|
 |_metadata_spec|[ElementsMetadataSpec](elements_rest_schemas#elementsmetadataspec)|Represents a spec for metadata.|
-|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
-|_public_visible|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
+|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The item metadata.|
+|_public_visible|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this item is publically visible.|
 
 <br>
 
@@ -1949,9 +2509,13 @@ This struct is referenced by the following functions:
 
 # ElementsCreateGooglePlayIapReceipt
 
+> **Elements Schema**: [CreateGooglePlayIapReceipt](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateGooglePlayIapReceipt)
+
+This struct represents a Google Play IAP Receipt.
+
 This struct is referenced by the following functions:
 
-* [elements_upload_google_play_iap_purchase](elements_rest_api#elements_upload_google_play_iap_purchase)
+* [elements_google_upload_google_play_iap_purchase](google#elements_google_upload_google_play_iap_purchase)
 
 <br>
 
@@ -1969,9 +2533,13 @@ This struct is referenced by the following functions:
 
 # ElementsBuildIndexRequest
 
+> **Elements Schema**: [BuildIndexRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/BuildIndexRequest)
+
+This struct contains settings to start a new indexing operation.
+
 This struct is referenced by the following functions:
 
-* [elements_build_indexes](elements_rest_api#elements_build_indexes)
+* [elements_index_build_indexes](index#elements_index_build_indexes)
 
 <br>
 
@@ -1988,6 +2556,10 @@ This struct is referenced by the following functions:
 
 # ElementsIndexMetadataObject
 
+> **Elements Schema**: [IndexMetadataObject](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/IndexMetadataObject)
+
+This struct represents an index metadata object.
+
 This struct is referenced by the following structs:
 
 * [ElementsIndexPlanStepObject](elements_rest_schemas#elementsindexplanstepobject)
@@ -1996,7 +2568,7 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_identifier|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
+|_identifier|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The identifier.|
 
 <br>
 
@@ -2005,6 +2577,8 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsIndexPlanStepObject
+
+> **Elements Schema**: [IndexPlanStepObject](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/IndexPlanStepObject)
 
 This struct is referenced by the following structs:
 
@@ -2026,6 +2600,8 @@ This struct is referenced by the following structs:
 
 # ElementsIndexPlanObject
 
+> **Elements Schema**: [IndexPlanObject](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/IndexPlanObject)
+
 This struct is referenced by the following structs:
 
 * [ElementsPaginationIndexPlanObject](elements_rest_schemas#elementspaginationindexplanobject)
@@ -2046,13 +2622,19 @@ This struct is referenced by the following structs:
 
 # ElementsPaginationIndexPlanObject
 
+> **Elements Schema**: [PaginationIndexPlanObject](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationIndexPlanObject)
+
+This struct is referenced by the following functions:
+
+* [elements_index_get_plans](index#elements_index_get_plans)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
 |_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsIndexPlanObject](elements_rest_schemas#elementsindexplanobject)||
 
 <br>
@@ -2062,6 +2644,21 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsInventoryItem
+
+> **Elements Schema**: [InventoryItem](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/InventoryItem)
+
+This struct represents an inventory item.
+
+This struct is referenced by the following functions:
+
+* [elements_inventory_get_advanced_inventory_item](inventory#elements_inventory_get_advanced_inventory_item)
+* [elements_inventory_update_simple_inventory_item](inventory#elements_inventory_update_simple_inventory_item)
+* [elements_inventory_adjust_advanced_inventory_item_quantity](inventory#elements_inventory_adjust_advanced_inventory_item_quantity)
+* [elements_inventory_create_advanced_inventory_item](inventory#elements_inventory_create_advanced_inventory_item)
+* [elements_inventory_get_simple_inventory_item](inventory#elements_inventory_get_simple_inventory_item)
+* [elements_inventory_update_simple_inventory_item_1](inventory#elements_inventory_update_simple_inventory_item_1)
+* [elements_inventory_adjust_simple_inventory_item_quantity](inventory#elements_inventory_adjust_simple_inventory_item_quantity)
+* [elements_inventory_create_simple_inventory_item](inventory#elements_inventory_create_simple_inventory_item)
 
 This struct is referenced by the following structs:
 
@@ -2086,9 +2683,13 @@ This struct is referenced by the following structs:
 
 # ElementsAdvancedInventoryItemQuantityAdjustment
 
+> **Elements Schema**: [AdvancedInventoryItemQuantityAdjustment](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/AdvancedInventoryItemQuantityAdjustment)
+
+This struct represents an advanced inventory item adjustment.
+
 This struct is referenced by the following functions:
 
-* [elements_adjust_advanced_inventory_item_quantity](elements_rest_api#elements_adjust_advanced_inventory_item_quantity)
+* [elements_inventory_adjust_advanced_inventory_item_quantity](inventory#elements_inventory_adjust_advanced_inventory_item_quantity)
 
 <br>
 
@@ -2106,9 +2707,13 @@ This struct is referenced by the following functions:
 
 # ElementsCreateAdvancedInventoryItemRequest
 
+> **Elements Schema**: [CreateAdvancedInventoryItemRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateAdvancedInventoryItemRequest)
+
+This struct represents an advanced inventory item creation request.
+
 This struct is referenced by the following functions:
 
-* [elements_create_advanced_inventory_item](elements_rest_api#elements_create_advanced_inventory_item)
+* [elements_inventory_create_advanced_inventory_item](inventory#elements_inventory_create_advanced_inventory_item)
 
 <br>
 
@@ -2127,14 +2732,23 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationInventoryItem
 
+> **Elements Schema**: [PaginationInventoryItem](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationInventoryItem)
+
+This struct contains a pagination of inventory items.
+
+This struct is referenced by the following functions:
+
+* [elements_inventory_get_advanced_inventory_items](inventory#elements_inventory_get_advanced_inventory_items)
+* [elements_inventory_get_simple_inventory_items](inventory#elements_inventory_get_simple_inventory_items)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsInventoryItem](elements_rest_schemas#elementsinventoryitem)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsInventoryItem](elements_rest_schemas#elementsinventoryitem)|An array holding structs representing inventory items.|
 
 <br>
 
@@ -2144,10 +2758,14 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateInventoryItemRequest
 
+> **Elements Schema**: [UpdateInventoryItemRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateInventoryItemRequest)
+
+This struct represents an inventory item update request.
+
 This struct is referenced by the following functions:
 
-* [elements_update_simple_inventory_item](elements_rest_api#elements_update_simple_inventory_item)
-* [elements_update_simple_inventory_item_1](elements_rest_api#elements_update_simple_inventory_item_1)
+* [elements_inventory_update_simple_inventory_item](inventory#elements_inventory_update_simple_inventory_item)
+* [elements_inventory_update_simple_inventory_item_1](inventory#elements_inventory_update_simple_inventory_item_1)
 
 <br>
 
@@ -2163,6 +2781,16 @@ This struct is referenced by the following functions:
 
 # ElementsDistinctInventoryItem
 
+> **Elements Schema**: [DistinctInventoryItem](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/DistinctInventoryItem)
+
+This struct represents a distinct inventory item.
+
+This struct is referenced by the following functions:
+
+* [elements_inventory_create_distinct_inventory_item](inventory#elements_inventory_create_distinct_inventory_item)
+* [elements_inventory_update_distinct_inventory_item](inventory#elements_inventory_update_distinct_inventory_item)
+* [elements_inventory_get_distinct_inventory_item](inventory#elements_inventory_get_distinct_inventory_item)
+
 This struct is referenced by the following structs:
 
 * [ElementsPaginationDistinctInventoryItem](elements_rest_schemas#elementspaginationdistinctinventoryitem)
@@ -2174,8 +2802,8 @@ This struct is referenced by the following structs:
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique ID of the inventory item itself.|
 |_item|[ElementsItem](elements_rest_schemas#elementsitem)|The Item to be issued upon redemption.|
 |_user|[ElementsUser](elements_rest_schemas#elementsuser)|The User associated with this Profile.|
-|_profile|[ElementsProfile](elements_rest_schemas#elementsprofile)||
-|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
+|_profile|[ElementsProfile](elements_rest_schemas#elementsprofile)|The profile.|
+|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The metadata.|
 
 <br>
 
@@ -2185,9 +2813,13 @@ This struct is referenced by the following structs:
 
 # ElementsCreateDistinctInventoryItemRequest
 
+> **Elements Schema**: [CreateDistinctInventoryItemRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateDistinctInventoryItemRequest)
+
+This struct represents a distinct inventory item creation request.
+
 This struct is referenced by the following functions:
 
-* [elements_create_distinct_inventory_item](elements_rest_api#elements_create_distinct_inventory_item)
+* [elements_inventory_create_distinct_inventory_item](inventory#elements_inventory_create_distinct_inventory_item)
 
 <br>
 
@@ -2196,7 +2828,7 @@ This struct is referenced by the following functions:
 |_item_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The digital goods item id.|
 |_user_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The id of the User owning this inventory item id.|
 |_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The the profileid of hte Profile owning this inventory item.|
-|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
+|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The metadata.|
 
 <br>
 
@@ -2206,14 +2838,22 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationDistinctInventoryItem
 
+> **Elements Schema**: [PaginationDistinctInventoryItem](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationDistinctInventoryItem)
+
+This struct contains a pagination of distinct inventory items.
+
+This struct is referenced by the following functions:
+
+* [elements_inventory_get_distinct_inventory_items](inventory#elements_inventory_get_distinct_inventory_items)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsDistinctInventoryItem](elements_rest_schemas#elementsdistinctinventoryitem)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsDistinctInventoryItem](elements_rest_schemas#elementsdistinctinventoryitem)|An array holding structs representing distinct inventory items.|
 
 <br>
 
@@ -2223,9 +2863,13 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateDistinctInventoryItemRequest
 
+> **Elements Schema**: [UpdateDistinctInventoryItemRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateDistinctInventoryItemRequest)
+
+This struct represents a distinct inventory item update request.
+
 This struct is referenced by the following functions:
 
-* [elements_update_distinct_inventory_item](elements_rest_api#elements_update_distinct_inventory_item)
+* [elements_inventory_update_distinct_inventory_item](inventory#elements_inventory_update_distinct_inventory_item)
 
 <br>
 
@@ -2233,7 +2877,7 @@ This struct is referenced by the following functions:
 |----|----|----|
 |_user_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The id of the User owning this inventory item id.|
 |_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The the profile id of hte Profile owning this inventory item.|
-|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
+|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The metadata.|
 
 <br>
 
@@ -2243,9 +2887,13 @@ This struct is referenced by the following functions:
 
 # ElementsSimpleInventoryItemQuantityAdjustment
 
+> **Elements Schema**: [SimpleInventoryItemQuantityAdjustment](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/SimpleInventoryItemQuantityAdjustment)
+
+This struct represents a simple inventory item quantity adjustment.
+
 This struct is referenced by the following functions:
 
-* [elements_adjust_simple_inventory_item_quantity](elements_rest_api#elements_adjust_simple_inventory_item_quantity)
+* [elements_inventory_adjust_simple_inventory_item_quantity](inventory#elements_inventory_adjust_simple_inventory_item_quantity)
 
 <br>
 
@@ -2262,9 +2910,13 @@ This struct is referenced by the following functions:
 
 # ElementsCreateSimpleInventoryItemRequest
 
+> **Elements Schema**: [CreateSimpleInventoryItemRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateSimpleInventoryItemRequest)
+
+This struct represents a simple inventory item creation request.
+
 This struct is referenced by the following functions:
 
-* [elements_create_simple_inventory_item](elements_rest_api#elements_create_simple_inventory_item)
+* [elements_inventory_create_simple_inventory_item](inventory#elements_inventory_create_simple_inventory_item)
 
 <br>
 
@@ -2281,6 +2933,10 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsPhoneMatchedInvitation
+
+> **Elements Schema**: [PhoneMatchedInvitation](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PhoneMatchedInvitation)
+
+This struct represents a single match between the user primary phone number and requested phone from invitation.
 
 This struct is referenced by the following structs:
 
@@ -2301,6 +2957,14 @@ This struct is referenced by the following structs:
 
 # ElementsInviteViaPhonesResponse
 
+> **Elements Schema**: [InviteViaPhonesResponse](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/InviteViaPhonesResponse)
+
+This struct represents a response to invite users with phone numbers list.
+
+This struct is referenced by the following functions:
+
+* [elements_invite_get_matched_user_profiles_with_phone_numbers](invite#elements_invite_get_matched_user_profiles_with_phone_numbers)
+
 <br>
 
 |Member|Type|Description|
@@ -2315,9 +2979,13 @@ This struct is referenced by the following structs:
 
 # ElementsInviteViaPhonesRequest
 
+> **Elements Schema**: [InviteViaPhonesRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/InviteViaPhonesRequest)
+
+This struct represents a request to invite users with phone numbers list.
+
 This struct is referenced by the following functions:
 
-* [elements_get_matched_user_profiles_with_phone_numbers](elements_rest_api#elements_get_matched_user_profiles_with_phone_numbers)
+* [elements_invite_get_matched_user_profiles_with_phone_numbers](invite#elements_invite_get_matched_user_profiles_with_phone_numbers)
 
 <br>
 
@@ -2332,6 +3000,10 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsSubjects
+
+> **Elements Schema**: [Subjects](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Subjects)
+
+This struct represents the subjects allowed to delete.
 
 This struct is referenced by the following structs:
 
@@ -2353,6 +3025,10 @@ This struct is referenced by the following structs:
 
 # ElementsAccessPermissions
 
+> **Elements Schema**: [AccessPermissions](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/AccessPermissions)
+
+This struct represents access permissions associated with LargeObject.
+
 This struct is referenced by the following structs:
 
 * [ElementsLargeObject](elements_rest_schemas#elementslargeobject)
@@ -2373,6 +3049,19 @@ This struct is referenced by the following structs:
 
 # ElementsLargeObject
 
+> **Elements Schema**: [LargeObject](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/LargeObject)
+
+This struct represents a LargeObject.
+
+This struct is referenced by the following functions:
+
+* [elements_large_object_mp_create_large_object](largeobject#elements_large_object_mp_create_large_object)
+* [elements_large_object_get_large_object](largeobject#elements_large_object_get_large_object)
+* [elements_large_object_update_large_object](largeobject#elements_large_object_update_large_object)
+* [elements_large_object_update_large_object_contents](largeobject#elements_large_object_update_large_object_contents)
+* [elements_large_object_create_large_object_1](largeobject#elements_large_object_create_large_object_1)
+* [elements_large_object_create_large_object_from_url](largeobject#elements_large_object_create_large_object_from_url)
+
 <br>
 
 |Member|Type|Description|
@@ -2392,6 +3081,8 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsContentDisposition
+
+> **Elements Schema**: [ContentDisposition](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/ContentDisposition)
 
 This struct is referenced by the following structs:
 
@@ -2419,6 +3110,10 @@ This struct is referenced by the following structs:
 
 # ElementsMediaType
 
+> **Elements Schema**: [MediaType](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/MediaType)
+
+This struct represents a media type.
+
 This struct is referenced by the following structs:
 
 * [ElementsMultiPart](elements_rest_schemas#elementsmultipart)
@@ -2429,11 +3124,11 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_subtype|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_parameters|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
-|_wildcard_type|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_wildcard_subtype|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
+|_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The media type.|
+|_subtype|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The media subtype.|
+|_parameters|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The parameters.|
+|_wildcard_type|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the type is a wildcard character * or not.|
+|_wildcard_subtype|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the subtype is a wildcard character * or not.|
 
 <br>
 
@@ -2442,6 +3137,10 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsMultiPart
+
+> **Elements Schema**: [MultiPart](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/MultiPart)
+
+This struct represents multipart form data.
 
 This struct is referenced by the following structs:
 
@@ -2471,6 +3170,8 @@ This struct is referenced by the following structs:
 
 # ElementsBodyPart
 
+> **Elements Schema**: [BodyPart](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/BodyPart)
+
 This struct is referenced by the following structs:
 
 * [ElementsMultiPart](elements_rest_schemas#elementsmultipart)
@@ -2496,6 +3197,8 @@ This struct is referenced by the following structs:
 
 # ElementsFormDataContentDisposition
 
+> **Elements Schema**: [FormDataContentDisposition](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/FormDataContentDisposition)
+
 This struct is referenced by the following structs:
 
 * [ElementsFormDataBodyPart](elements_rest_schemas#elementsformdatabodypart)
@@ -2520,6 +3223,8 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsFormDataBodyPart
+
+> **Elements Schema**: [FormDataBodyPart](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/FormDataBodyPart)
 
 <br>
 
@@ -2548,6 +3253,8 @@ This struct is referenced by the following structs:
 
 # ElementsMultivaluedMapStringParameterizedHeader
 
+> **Elements Schema**: [MultivaluedMapStringParameterizedHeader](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/MultivaluedMapStringParameterizedHeader)
+
 <br>
 
 |Member|Type|Description|
@@ -2561,6 +3268,8 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsMultivaluedMapStringString
+
+> **Elements Schema**: [MultivaluedMapStringString](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/MultivaluedMapStringString)
 
 <br>
 
@@ -2576,6 +3285,8 @@ This struct is referenced by the following structs:
 
 # ElementsParameterizedHeader
 
+> **Elements Schema**: [ParameterizedHeader](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/ParameterizedHeader)
+
 <br>
 
 |Member|Type|Description|
@@ -2590,6 +3301,10 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsSubjectRequest
+
+> **Elements Schema**: [SubjectRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/SubjectRequest)
+
+This struct specifies the Subjects which can operate against the LargeObject.
 
 This struct is referenced by the following structs:
 
@@ -2613,9 +3328,14 @@ This struct is referenced by the following structs:
 
 # ElementsCreateLargeObjectRequest
 
+> **Elements Schema**: [CreateLargeObjectRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateLargeObjectRequest)
+
+This struct represents a LargeObject request.
+
 This struct is referenced by the following functions:
 
-* [elements_create_large_object_1](elements_rest_api#elements_create_large_object_1)
+* [elements_large_object_mp_create_large_object_1](largeobject#elements_large_object_mp_create_large_object_1)
+* [elements_large_object_create_large_object_1](largeobject#elements_large_object_create_large_object_1)
 
 <br>
 
@@ -2634,9 +3354,14 @@ This struct is referenced by the following functions:
 
 # ElementsCreateLargeObjectFromUrlRequest
 
+> **Elements Schema**: [CreateLargeObjectFromUrlRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateLargeObjectFromUrlRequest)
+
+This struct represents a LargeObject request from URL.
+
 This struct is referenced by the following functions:
 
-* [elements_create_large_object_from_url](elements_rest_api#elements_create_large_object_from_url)
+* [elements_large_object_mp_create_large_object_from_url](largeobject#elements_large_object_mp_create_large_object_from_url)
+* [elements_large_object_create_large_object_from_url](largeobject#elements_large_object_create_large_object_from_url)
 
 <br>
 
@@ -2656,9 +3381,13 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateLargeObjectRequest
 
+> **Elements Schema**: [UpdateLargeObjectRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateLargeObjectRequest)
+
+This struct represents a LargeObject update request.
+
 This struct is referenced by the following functions:
 
-* [elements_update_large_object](elements_rest_api#elements_update_large_object)
+* [elements_large_object_update_large_object](largeobject#elements_large_object_update_large_object)
 
 <br>
 
@@ -2677,10 +3406,15 @@ This struct is referenced by the following functions:
 
 # ElementsLeaderboard
 
+> **Elements Schema**: [Leaderboard](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Leaderboard)
+
+This struct represents a leaderboard.
+
 This struct is referenced by the following functions:
 
-* [elements_create_leaderboard](elements_rest_api#elements_create_leaderboard)
-* [elements_update_leaderboard](elements_rest_api#elements_update_leaderboard)
+* [elements_leaderboard_create_leaderboard](leaderboard#elements_leaderboard_create_leaderboard)
+* [elements_leaderboard_get_leaderboard](leaderboard#elements_leaderboard_get_leaderboard)
+* [elements_leaderboard_update_leaderboard](leaderboard#elements_leaderboard_update_leaderboard)
 
 This struct is referenced by the following structs:
 
@@ -2695,7 +3429,7 @@ This struct is referenced by the following structs:
 |_score_strategy_type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The score strategy for the leaderboard. Current options are OVERWRITE_IF_GREATER and ACCUMULATE.|
 |_title|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user-presentable name or title for for the leaderboard.|
 |_score_units|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The units-of measure for the score type of the leaderboard.|
-|_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The leaderboard ID.|
 |_first_epoch_timestamp|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The time at which the leaderboard epoch intervals should begin (in ms). If null, then the leaderboard is all-time and not epochal. During creation, if this value is provided, then epochInterval must also be provided.|
 |_epoch_interval|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The duration for a leaderboard epoch interval (in ms). If null, then the leaderboard is all-time and not epochal. During creation, if this value is provided, then firstEpochTimestamp must also be provided.|
 
@@ -2707,14 +3441,22 @@ This struct is referenced by the following structs:
 
 # ElementsPaginationLeaderboard
 
+> **Elements Schema**: [PaginationLeaderboard](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationLeaderboard)
+
+This struct contains a pagination of leaderboards.
+
+This struct is referenced by the following functions:
+
+* [elements_leaderboard_get_leaderboards](leaderboard#elements_leaderboard_get_leaderboards)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsLeaderboard](elements_rest_schemas#elementsleaderboard)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsLeaderboard](elements_rest_schemas#elementsleaderboard)|An array holding structs representing leaderboards.|
 
 <br>
 
@@ -2724,9 +3466,13 @@ This struct is referenced by the following structs:
 
 # ElementsScore
 
+> **Elements Schema**: [Score](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Score)
+
+This struct represents a score.
+
 This struct is referenced by the following functions:
 
-* [elements_create_score](elements_rest_api#elements_create_score)
+* [elements_score_create_score](score#elements_score_create_score)
 
 This struct is referenced by the following structs:
 
@@ -2737,7 +3483,7 @@ This struct is referenced by the following structs:
 |Member|Type|Description|
 |----|----|----|
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The ID of the Score|
-|_profile|[ElementsProfile](elements_rest_schemas#elementsprofile)||
+|_profile|[ElementsProfile](elements_rest_schemas#elementsprofile)|The profile.|
 |_creation_timestamp|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The time at which the score was created on the server.|
 |_leaderboard_epoch|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The epoch to which the score belongs for the associated leaderboard. By convention, if the leaderboard is all-time, this value will be set to zero.|
 |_point_value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The point value of the score.|
@@ -2751,6 +3497,10 @@ This struct is referenced by the following structs:
 
 # ElementsRank
 
+> **Elements Schema**: [Rank](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Rank)
+
+This struct represents a rank.
+
 This struct is referenced by the following structs:
 
 * [ElementsPaginationRank](elements_rest_schemas#elementspaginationrank)
@@ -2759,7 +3509,7 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_score|[ElementsScore](elements_rest_schemas#elementsscore)||
+|_score|[ElementsScore](elements_rest_schemas#elementsscore)|The score belonging to the rank.|
 |_position|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The position of the associated score in the result set.|
 
 <br>
@@ -2770,14 +3520,23 @@ This struct is referenced by the following structs:
 
 # ElementsPaginationRank
 
+> **Elements Schema**: [PaginationRank](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationRank)
+
+This struct contains a pagination of ranks.
+
+This struct is referenced by the following functions:
+
+* [elements_rank_get_rank_among_friends](rank#elements_rank_get_rank_among_friends)
+* [elements_rank_get_rank_among_mutual_followers](rank#elements_rank_get_rank_among_mutual_followers)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsRank](elements_rest_schemas#elementsrank)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsRank](elements_rest_schemas#elementsrank)|An array holding structs representing ranks.|
 
 <br>
 
@@ -2786,6 +3545,10 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsRankRow
+
+> **Elements Schema**: [RankRow](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/RankRow)
+
+This struct represents a rank row.
 
 This struct is referenced by the following structs:
 
@@ -2814,11 +3577,15 @@ This struct is referenced by the following structs:
 
 # ElementsTabulationRankRow
 
+> **Elements Schema**: [TabulationRankRow](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/TabulationRankRow)
+
+This struct represents a tabulation of rank rows.
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_rows|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsRankRow](elements_rest_schemas#elementsrankrow)||
+|_rows|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsRankRow](elements_rest_schemas#elementsrankrow)|An array containing the rank rows.|
 
 <br>
 
@@ -2828,9 +3595,16 @@ This struct is referenced by the following structs:
 
 # ElementsMatch
 
+> **Elements Schema**: [Match](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Match)
+
+This struct represents a single one-on-one match between the current player and an opponent. Once matched, the player will be able to create a game against the supplied opposing player. The server may modify or delete matches based on a variety of circumstances.
+
+See: [Matchmaking](https://namazustudios.com/docs/namazu-elements-core/features/configuration/matchmaking/)
+
 This struct is referenced by the following functions:
 
-* [elements_create_match](elements_rest_api#elements_create_match)
+* [elements_match_create_match](match#elements_match_create_match)
+* [elements_match_get_match](match#elements_match_get_match)
 
 This struct is referenced by the following structs:
 
@@ -2841,10 +3615,10 @@ This struct is referenced by the following structs:
 |Member|Type|Description|
 |----|----|----|
 |_scheme|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The scheme to use when matching with other players.|
-|_player|[ElementsProfile](elements_rest_schemas#elementsprofile)||
+|_player|[ElementsProfile](elements_rest_schemas#elementsprofile)|The current player's profile.|
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique ID of the match.|
 |_scope|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|An optional scope for the match.  For example, if the match were part of a tournament, it could be scoped to the unique ID of the tournament.|
-|_opponent|[ElementsProfile](elements_rest_schemas#elementsprofile)||
+|_opponent|[ElementsProfile](elements_rest_schemas#elementsprofile)|The opponent's profile.|
 |_last_updated_timestamp|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The time of the last modification of the match.|
 |_game_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The system-assigned game ID of the match.  Null until the match is successfully made.|
 |_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|Additional arbitrary metadata that is attached to the match.|
@@ -2857,14 +3631,22 @@ This struct is referenced by the following structs:
 
 # ElementsPaginationMatch
 
+> **Elements Schema**: [PaginationMatch](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationMatch)
+
+This struct contains a pagination of matches.
+
+This struct is referenced by the following functions:
+
+* [elements_match_get_matches](match#elements_match_get_matches)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsMatch](elements_rest_schemas#elementsmatch)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsMatch](elements_rest_schemas#elementsmatch)|An array holding structs representing the matches.|
 
 <br>
 
@@ -2873,6 +3655,18 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsMetadata
+
+> **Elements Schema**: [Metadata](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Metadata)
+
+This struct represents a custom metadata object.
+
+See: [Metadata](https://namazustudios.com/docs/namazu-elements-core/features/schemas-and-metadata-specifications/)
+
+This struct is referenced by the following functions:
+
+* [elements_metadata_create_metadata](metadata#elements_metadata_create_metadata)
+* [elements_metadata_get_metadata_object](metadata#elements_metadata_get_metadata_object)
+* [elements_metadata_update_metadata](metadata#elements_metadata_update_metadata)
 
 This struct is referenced by the following structs:
 
@@ -2896,9 +3690,13 @@ This struct is referenced by the following structs:
 
 # ElementsCreateMetadataRequest
 
+> **Elements Schema**: [CreateMetadataRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateMetadataRequest)
+
+This struct represents a metadata creation request.
+
 This struct is referenced by the following functions:
 
-* [elements_create_metadata](elements_rest_api#elements_create_metadata)
+* [elements_metadata_create_metadata](metadata#elements_metadata_create_metadata)
 
 <br>
 
@@ -2917,14 +3715,22 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationMetadata
 
+> **Elements Schema**: [PaginationMetadata](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationMetadata)
+
+This struct contains a pagination of metadata.
+
+This struct is referenced by the following functions:
+
+* [elements_metadata_get_metadata_objects](metadata#elements_metadata_get_metadata_objects)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsMetadata](elements_rest_schemas#elementsmetadata)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsMetadata](elements_rest_schemas#elementsmetadata)|An array holding structs representing the metadata.|
 
 <br>
 
@@ -2934,9 +3740,13 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateMetadataRequest
 
+> **Elements Schema**: [UpdateMetadataRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateMetadataRequest)
+
+This struct represents a metadata update request.
+
 This struct is referenced by the following functions:
 
-* [elements_update_metadata](elements_rest_api#elements_update_metadata)
+* [elements_metadata_update_metadata](metadata#elements_metadata_update_metadata)
 
 <br>
 
@@ -2954,6 +3764,10 @@ This struct is referenced by the following functions:
 
 # ElementsReward
 
+> **Elements Schema**: [Reward](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Reward)
+
+This struct represents a reward(s) that will be granted upon completion.
+
 This struct is referenced by the following structs:
 
 * [ElementsStep](elements_rest_schemas#elementsstep)
@@ -2964,7 +3778,7 @@ This struct is referenced by the following structs:
 |----|----|----|
 |_item|[ElementsItem](elements_rest_schemas#elementsitem)|The Item to be issued upon redemption.|
 |_quantity|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The quantity of the Item that is rewarded|
-|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)||
+|_metadata|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The metadata for this reward|
 
 <br>
 
@@ -2973,6 +3787,12 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsStep
+
+> **Elements Schema**: [Step](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Step)
+
+This struct represents a step to be completed.
+
+See: [Progress and Missions](https://namazustudios.com/docs/namazu-elements-core/features/progress-and-missions/)
 
 This struct is referenced by the following structs:
 
@@ -2998,10 +3818,17 @@ This struct is referenced by the following structs:
 
 # ElementsMission
 
+> **Elements Schema**: [Mission](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Mission)
+
+This struct represents a mission.
+
+See: [Progress and Missions](https://namazustudios.com/docs/namazu-elements-core/features/progress-and-missions/)
+
 This struct is referenced by the following functions:
 
-* [elements_create_mission](elements_rest_api#elements_create_mission)
-* [elements_update_mission](elements_rest_api#elements_update_mission)
+* [elements_mission_create_mission](mission#elements_mission_create_mission)
+* [elements_mission_get_mission_by_name_or_id](mission#elements_mission_get_mission_by_name_or_id)
+* [elements_mission_update_mission](mission#elements_mission_update_mission)
 
 This struct is referenced by the following structs:
 
@@ -3029,14 +3856,22 @@ This struct is referenced by the following structs:
 
 # ElementsPaginationMission
 
+> **Elements Schema**: [PaginationMission](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationMission)
+
+This struct contains a pagination of missions.
+
+This struct is referenced by the following functions:
+
+* [elements_mission_get_missions](mission#elements_mission_get_missions)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsMission](elements_rest_schemas#elementsmission)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsMission](elements_rest_schemas#elementsmission)|An array holding structs representing the missions.|
 
 <br>
 
@@ -3045,6 +3880,10 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsProgressMissionInfo
+
+> **Elements Schema**: [ProgressMissionInfo](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/ProgressMissionInfo)
+
+This struct contains info on a mission's progress.
 
 This struct is referenced by the following structs:
 
@@ -3071,6 +3910,16 @@ This struct is referenced by the following structs:
 
 # ElementsSchedule
 
+> **Elements Schema**: [Schedule](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Schedule)
+
+This struct represents a schedule.
+
+This struct is referenced by the following functions:
+
+* [elements_schedule_create_schedule](schedule#elements_schedule_create_schedule)
+* [elements_schedule_get_schedule_by_name_or_id](schedule#elements_schedule_get_schedule_by_name_or_id)
+* [elements_schedule_update_schedule](schedule#elements_schedule_update_schedule)
+
 This struct is referenced by the following structs:
 
 * [ElementsScheduleEvent](elements_rest_schemas#elementsscheduleevent)
@@ -3083,7 +3932,7 @@ This struct is referenced by the following structs:
 |----|----|----|
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique ID of the schedule.|
 |_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique name of the schedule.|
-|_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The display name of the schedule.|
 |_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The description for this schedule.|
 
 <br>
@@ -3094,6 +3943,16 @@ This struct is referenced by the following structs:
 
 # ElementsScheduleEvent
 
+> **Elements Schema**: [ScheduleEvent](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/ScheduleEvent)
+
+This struct represents a listing of ScheduleEvents which are managing this Progress. Empty or `undefined` if the Progress is not managed as part of a Schedule.
+
+This struct is referenced by the following functions:
+
+* [elements_schedule_create_schedule_event](schedule#elements_schedule_create_schedule_event)
+* [elements_schedule_get_schedule_event_by_name_or_id](schedule#elements_schedule_get_schedule_event_by_name_or_id)
+* [elements_schedule_update_schedule_event](schedule#elements_schedule_update_schedule_event)
+
 This struct is referenced by the following structs:
 
 * [ElementsProgress](elements_rest_schemas#elementsprogress)
@@ -3103,9 +3962,9 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_schedule|[ElementsSchedule](elements_rest_schemas#elementsschedule)||
-|_missions|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsMission](elements_rest_schemas#elementsmission)||
+|_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The ID of the listing|
+|_schedule|[ElementsSchedule](elements_rest_schemas#elementsschedule)|The schedule|
+|_missions|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsMission](elements_rest_schemas#elementsmission)|An array containing the missions|
 |_begin|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 |_end|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
 
@@ -3117,10 +3976,15 @@ This struct is referenced by the following structs:
 
 # ElementsProgress
 
+> **Elements Schema**: [Progress](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Progress)
+
+This struct represents a progress instance.
+
 This struct is referenced by the following functions:
 
-* [elements_create_progress](elements_rest_api#elements_create_progress)
-* [elements_update_progress](elements_rest_api#elements_update_progress)
+* [elements_progress_create_progress](progress#elements_progress_create_progress)
+* [elements_progress_get_progress_by_name_or_id](progress#elements_progress_get_progress_by_name_or_id)
+* [elements_progress_update_progress](progress#elements_progress_update_progress)
 
 This struct is referenced by the following structs:
 
@@ -3131,7 +3995,7 @@ This struct is referenced by the following structs:
 |Member|Type|Description|
 |----|----|----|
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique ID of the progress instance|
-|_profile|[ElementsProfile](elements_rest_schemas#elementsprofile)||
+|_profile|[ElementsProfile](elements_rest_schemas#elementsprofile)|The profile.|
 |_mission|[ElementsProgressMissionInfo](elements_rest_schemas#elementsprogressmissioninfo)|The mission|
 |_current_step|[ElementsStep](elements_rest_schemas#elementsstep)|The final repeating step (may be null if step(s) are specified)|
 |_remaining|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The remaining actions|
@@ -3149,14 +4013,22 @@ This struct is referenced by the following structs:
 
 # ElementsPaginationProgress
 
+> **Elements Schema**: [PaginationProgress](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationProgress)
+
+This struct contains a pagination of progress instances.
+
+This struct is referenced by the following functions:
+
+* [elements_schedule_get_schedule_progresses](schedule#elements_schedule_get_schedule_progresses)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProgress](elements_rest_schemas#elementsprogress)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProgress](elements_rest_schemas#elementsprogress)|An array holding structs representing the progress instances.|
 
 <br>
 
@@ -3166,6 +4038,10 @@ This struct is referenced by the following structs:
 
 # ElementsProgressRow
 
+> **Elements Schema**: [ProgressRow](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/ProgressRow)
+
+This struct represents a progress row.
+
 This struct is referenced by the following structs:
 
 * [ElementsTabulationProgressRow](elements_rest_schemas#elementstabulationprogressrow)
@@ -3174,14 +4050,14 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_profile_image_url|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_profile_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_step_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_step_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_remaining|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_step_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
+|_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The ID.|
+|_profile_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The profile ID.|
+|_profile_image_url|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The profile image URL.|
+|_profile_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The profile display name.|
+|_step_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The step display name.|
+|_step_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The step description.|
+|_remaining|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The remaining steps.|
+|_step_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The step count.|
 
 <br>
 
@@ -3191,11 +4067,15 @@ This struct is referenced by the following structs:
 
 # ElementsTabulationProgressRow
 
+> **Elements Schema**: [TabulationProgressRow](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/TabulationProgressRow)
+
+This struct represents a tabulation of progress rows.
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_rows|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProgressRow](elements_rest_schemas#elementsprogressrow)||
+|_rows|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProgressRow](elements_rest_schemas#elementsprogressrow)|An array containing the progress rows.|
 
 <br>
 
@@ -3205,14 +4085,22 @@ This struct is referenced by the following structs:
 
 # ElementsPaginationRewardIssuance
 
+> **Elements Schema**: [PaginationRewardIssuance](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationRewardIssuance)
+
+This struct contains a pagination of reward issuances.
+
+This struct is referenced by the following functions:
+
+* [elements_reward_issuance_get_reward_issuances](reward_issuance#elements_reward_issuance_get_reward_issuances)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsRewardIssuance](elements_rest_schemas#elementsrewardissuance)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsRewardIssuance](elements_rest_schemas#elementsrewardissuance)|An array holding structs representing the reward issuances.|
 
 <br>
 
@@ -3221,6 +4109,15 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsRewardIssuanceRedemptionResult
+
+> **Elements Schema**: [RewardIssuanceRedemptionResult](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/RewardIssuanceRedemptionResult)
+
+This struct represents a reward issuance redemption result.
+
+This struct is referenced by the following functions:
+
+* [elements_reward_issuance_redeem_reward_issuance](reward_issuance#elements_reward_issuance_redeem_reward_issuance)
+* [elements_reward_issuance_redeem_reward_issuances](reward_issuance#elements_reward_issuance_redeem_reward_issuances)
 
 <br>
 
@@ -3239,17 +4136,21 @@ This struct is referenced by the following structs:
 
 # ElementsCreateScheduleEventRequest
 
+> **Elements Schema**: [CreateScheduleEventRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateScheduleEventRequest)
+
+This struct represents a schedule event creation request.
+
 This struct is referenced by the following functions:
 
-* [elements_create_schedule_event](elements_rest_api#elements_create_schedule_event)
+* [elements_schedule_create_schedule_event](schedule#elements_schedule_create_schedule_event)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_mission_names_or_ids|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_begin|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_end|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
+|_mission_names_or_ids|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The names or IDs of the missions.|
+|_begin|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The begin time.|
+|_end|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The end time.|
 
 <br>
 
@@ -3259,14 +4160,22 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationScheduleEvent
 
+> **Elements Schema**: [PaginationScheduleEvent](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationScheduleEvent)
+
+This struct represents a pagination of schedule events.
+
+This struct is referenced by the following functions:
+
+* [elements_schedule_get_schedule_events](schedule#elements_schedule_get_schedule_events)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsScheduleEvent](elements_rest_schemas#elementsscheduleevent)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsScheduleEvent](elements_rest_schemas#elementsscheduleevent)|An array holding structs representing the schedule events.|
 
 <br>
 
@@ -3276,17 +4185,21 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateScheduleEventRequest
 
+> **Elements Schema**: [UpdateScheduleEventRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateScheduleEventRequest)
+
+This struct represents a schedule event update request.
+
 This struct is referenced by the following functions:
 
-* [elements_update_schedule_event](elements_rest_api#elements_update_schedule_event)
+* [elements_schedule_update_schedule_event](schedule#elements_schedule_update_schedule_event)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_mission_names_or_ids|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_begin|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_end|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
+|_mission_names_or_ids|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The names or IDs of the missions.|
+|_begin|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The begin time.|
+|_end|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The end time.|
 
 <br>
 
@@ -3296,17 +4209,21 @@ This struct is referenced by the following functions:
 
 # ElementsCreateScheduleRequest
 
+> **Elements Schema**: [CreateScheduleRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateScheduleRequest)
+
+This struct represents a schedule creation request.
+
 This struct is referenced by the following functions:
 
-* [elements_create_schedule](elements_rest_api#elements_create_schedule)
+* [elements_schedule_create_schedule](schedule#elements_schedule_create_schedule)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The schedule name.|
+|_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The schedule display name.|
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The schedule description.|
 
 <br>
 
@@ -3316,14 +4233,22 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationSchedule
 
+> **Elements Schema**: [PaginationSchedule](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationSchedule)
+
+This struct contains a pagination of schedules.
+
+This struct is referenced by the following functions:
+
+* [elements_schedule_get_schedules](schedule#elements_schedule_get_schedules)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsSchedule](elements_rest_schemas#elementsschedule)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsSchedule](elements_rest_schemas#elementsschedule)|An array holding structs representing the schedules.|
 
 <br>
 
@@ -3333,17 +4258,21 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateScheduleRequest
 
+> **Elements Schema**: [UpdateScheduleRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateScheduleRequest)
+
+This struct represents a schedule update request.
+
 This struct is referenced by the following functions:
 
-* [elements_update_schedule](elements_rest_api#elements_update_schedule)
+* [elements_schedule_update_schedule](schedule#elements_schedule_update_schedule)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The schedule name.|
+|_display_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The schedule display name.|
+|_description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The schedule description.|
 
 <br>
 
@@ -3353,10 +4282,14 @@ This struct is referenced by the following functions:
 
 # ElementsFCMRegistration
 
+> **Elements Schema**: [FCMRegistration](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/FCMRegistration)
+
+This struct represents a Firebase Cloud Messaging Registration Token.
+
 This struct is referenced by the following functions:
 
-* [elements_create_fcm_registration](elements_rest_api#elements_create_fcm_registration)
-* [elements_update_registration](elements_rest_api#elements_update_registration)
+* [elements_notification_create_fcm_registration](notification#elements_notification_create_fcm_registration)
+* [elements_notification_update_registration](notification#elements_notification_update_registration)
 
 <br>
 
@@ -3364,7 +4297,7 @@ This struct is referenced by the following functions:
 |----|----|----|
 |_registration_token|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The actual Firebase registration.|
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The the unique id of the token stored in the database.|
-|_profile|[ElementsProfile](elements_rest_schemas#elementsprofile)||
+|_profile|[ElementsProfile](elements_rest_schemas#elementsprofile)|The profile.|
 
 <br>
 
@@ -3374,9 +4307,13 @@ This struct is referenced by the following functions:
 
 # ElementsCreateProfileRequest
 
+> **Elements Schema**: [CreateProfileRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateProfileRequest)
+
+This struct represents a request to create a profile for a user.
+
 This struct is referenced by the following functions:
 
-* [elements_create_profile](elements_rest_api#elements_create_profile)
+* [elements_profile_create_profile](profile#elements_profile_create_profile)
 
 <br>
 
@@ -3396,9 +4333,13 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateProfileRequest
 
+> **Elements Schema**: [UpdateProfileRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateProfileRequest)
+
+This struct represents a request to update a profile.
+
 This struct is referenced by the following functions:
 
-* [elements_update_profile](elements_rest_api#elements_update_profile)
+* [elements_profile_update_profile](profile#elements_profile_update_profile)
 
 <br>
 
@@ -3416,9 +4357,13 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateProfileImageRequest
 
+> **Elements Schema**: [UpdateProfileImageRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateProfileImageRequest)
+
+This struct represents a request to update an image profile.
+
 This struct is referenced by the following functions:
 
-* [elements_update_profile_image](elements_rest_api#elements_update_profile_image)
+* [elements_profile_update_profile_image](profile#elements_profile_update_profile_image)
 
 <br>
 
@@ -3434,6 +4379,18 @@ This struct is referenced by the following functions:
 
 # ElementsSaveDataDocument
 
+> **Elements Schema**: [SaveDataDocument](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/SaveDataDocument)
+
+This struct represents an arbitrary save data document that persists on the server. The document saves with a version identifier such that clients may resolve conflicts between the local copy and the remote copy.
+
+This struct is referenced by the following functions:
+
+* [elements_save_data_create_save_document](save_data#elements_save_data_create_save_document)
+* [elements_save_data_update_save_document](save_data#elements_save_data_update_save_document)
+* [elements_save_data_get_save_data_document](save_data#elements_save_data_get_save_data_document)
+* [elements_save_data_get_user_save_data_document_by_slot](save_data#elements_save_data_get_user_save_data_document_by_slot)
+* [elements_save_data_get_profile_save_data_document_by_slot](save_data#elements_save_data_get_profile_save_data_document_by_slot)
+
 This struct is referenced by the following structs:
 
 * [ElementsPaginationSaveDataDocument](elements_rest_schemas#elementspaginationsavedatadocument)
@@ -3447,7 +4404,7 @@ This struct is referenced by the following structs:
 |_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The database assigned unique ID of the document.|
 |_slot|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The slot of the property.|
 |_user|[ElementsUser](elements_rest_schemas#elementsuser)|The User associated with this Profile.|
-|_profile|[ElementsProfile](elements_rest_schemas#elementsprofile)||
+|_profile|[ElementsProfile](elements_rest_schemas#elementsprofile)|The profile.|
 |_timestamp|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The timestamp of the last write to this document.|
 
 <br>
@@ -3458,9 +4415,13 @@ This struct is referenced by the following structs:
 
 # ElementsCreateSaveDataDocumentRequest
 
+> **Elements Schema**: [CreateSaveDataDocumentRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateSaveDataDocumentRequest)
+
+This struct is used to create a save data document on the remote.
+
 This struct is referenced by the following functions:
 
-* [elements_create_save_document](elements_rest_api#elements_create_save_document)
+* [elements_save_data_create_save_document](save_data#elements_save_data_create_save_document)
 
 <br>
 
@@ -3479,14 +4440,22 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationSaveDataDocument
 
+> **Elements Schema**: [PaginationSaveDataDocument](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationSaveDataDocument)
+
+This struct contains a pagination of save data documents.
+
+This struct is referenced by the following functions:
+
+* [elements_save_data_get_save_data_documents](save_data#elements_save_data_get_save_data_documents)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsSaveDataDocument](elements_rest_schemas#elementssavedatadocument)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsSaveDataDocument](elements_rest_schemas#elementssavedatadocument)|An array holding structs representing the save data documents.|
 
 <br>
 
@@ -3496,17 +4465,21 @@ This struct is referenced by the following functions:
 
 # ElementsUpdateSaveDataDocumentRequest
 
+> **Elements Schema**: [UpdateSaveDataDocumentRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateSaveDataDocumentRequest)
+
+This struct is used to update a save data document. This accepts the contents of the document as well as the versioning information required to take the update properly.
+
 This struct is referenced by the following functions:
 
-* [elements_update_save_document](elements_rest_api#elements_update_save_document)
+* [elements_save_data_update_save_document](save_data#elements_save_data_update_save_document)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_contents|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_force|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_version|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_contents|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The contents of the save data.|
+|_force|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to force the update.|
+|_version|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The version.|
 
 <br>
 
@@ -3516,9 +4489,14 @@ This struct is referenced by the following functions:
 
 # ElementsCreateMetadataSpecRequest
 
+> **Elements Schema**: [CreateMetadataSpecRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateMetadataSpecRequest)
+
+This struct represents a request to create a MetadataSpec definition.
+
 This struct is referenced by the following functions:
 
-* [elements_create_metadata_spec](elements_rest_api#elements_create_metadata_spec)
+* [elements_metadata_create_metadata_spec](metadata#elements_metadata_create_metadata_spec)
+* [elements_metadata_spec_create_metadata_spec](metadata#elements_metadata_spec_create_metadata_spec)
 
 <br>
 
@@ -3536,6 +4514,10 @@ This struct is referenced by the following functions:
 
 # ElementsEditorLayout
 
+> **Elements Schema**: [EditorLayout](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/EditorLayout)
+
+This struct defines an editor layout element.
+
 This struct is referenced by the following structs:
 
 * [ElementsEditorSchema](elements_rest_schemas#elementseditorschema)
@@ -3544,9 +4526,9 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_key|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_title|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_placeholder|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_key|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The key.|
+|_title|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The title.|
+|_placeholder|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The placeholder.|
 
 <br>
 
@@ -3555,6 +4537,16 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsJsonSchema
+
+> **Elements Schema**: [JsonSchema](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/JsonSchema)
+
+This struct represents a subset of the JSON-Schema.
+
+See: https://json-schema.org/draft/2020-12/json-schema-core
+
+This struct is referenced by the following functions:
+
+* [elements_metadata_spec_get_json_schema](metadata#elements_metadata_spec_get_json_schema)
 
 This struct is referenced by the following structs:
 
@@ -3580,6 +4572,14 @@ This struct is referenced by the following structs:
 
 # ElementsEditorSchema
 
+> **Elements Schema**: [EditorSchema](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/EditorSchema)
+
+This struct defines an editor schema which contains a JSON Schema, layout, and initial data for the editor.
+
+This struct is referenced by the following functions:
+
+* [elements_metadata_spec_get_editor_schema](metadata#elements_metadata_spec_get_editor_schema)
+
 <br>
 
 |Member|Type|Description|
@@ -3595,6 +4595,12 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsJsonSchemaProperty
+
+> **Elements Schema**: [JsonSchemaProperty](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/JsonSchemaProperty)
+
+This struct defines a JSON schema property.
+
+See: https://json-schema.org/draft/2020-12/json-schema-core
 
 <br>
 
@@ -3613,14 +4619,22 @@ This struct is referenced by the following structs:
 
 # ElementsPaginationMetadataSpec
 
+> **Elements Schema**: [PaginationMetadataSpec](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationMetadataSpec)
+
+This struct represents a pagination of metadata specs.
+
+This struct is referenced by the following functions:
+
+* [elements_metadata_spec_get_metadata_specs](metadata#elements_metadata_spec_get_metadata_specs)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsMetadataSpec](elements_rest_schemas#elementsmetadataspec)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsMetadataSpec](elements_rest_schemas#elementsmetadataspec)|An array holding structs representing the metadata specs.|
 
 <br>
 
@@ -3630,9 +4644,14 @@ This struct is referenced by the following structs:
 
 # ElementsUpdateMetadataSpecRequest
 
+> **Elements Schema**: [UpdateMetadataSpecRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UpdateMetadataSpecRequest)
+
+This struct represents a request to update a MetadataSpec.
+
 This struct is referenced by the following functions:
 
-* [elements_update_metadata_spec](elements_rest_api#elements_update_metadata_spec)
+* [elements_metadata_update_metadata_spec](metadata#elements_metadata_update_metadata_spec)
+* [elements_metadata_spec_update_metadata_spec](metadata#elements_metadata_spec_update_metadata_spec)
 
 <br>
 
@@ -3649,6 +4668,14 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsMockSessionCreation
+
+> **Elements Schema**: [MockSessionCreation](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/MockSessionCreation)
+
+This struct represents the mock session creation.
+
+This struct is referenced by the following functions:
+
+* [elements_mock_session_create_mock_session](session#elements_mock_session_create_mock_session)
 
 <br>
 
@@ -3667,16 +4694,20 @@ This struct is referenced by the following functions:
 
 # ElementsMockSessionRequest
 
+> **Elements Schema**: [MockSessionRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/MockSessionRequest)
+
+This struct is used to create a mock session with the server. This will create a temporary user as well which will exist for a short period of time.
+
 This struct is referenced by the following functions:
 
-* [elements_create_mock_session](elements_rest_api#elements_create_mock_session)
+* [elements_mock_session_create_mock_session](session#elements_mock_session_create_mock_session)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
 |_lifetime_in_seconds|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The lifetime of the user in seconds.  After this amount of time,|
-|_application|[ElementsApplication](elements_rest_schemas#elementsapplication)||
+|_application|[ElementsApplication](elements_rest_schemas#elementsapplication)|The application.|
 
 <br>
 
@@ -3686,9 +4717,13 @@ This struct is referenced by the following functions:
 
 # ElementsUsernamePasswordSessionRequest
 
+> **Elements Schema**: [UsernamePasswordSessionRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UsernamePasswordSessionRequest)
+
+This struct represents a session request using a user ID and password.
+
 This struct is referenced by the following functions:
 
-* [elements_create_username_password_session](elements_rest_api#elements_create_username_password_session)
+* [elements_session_create_username_password_session](session#elements_session_create_username_password_session)
 
 <br>
 
@@ -3707,6 +4742,10 @@ This struct is referenced by the following functions:
 
 # ElementsDatabaseHealthStatus
 
+> **Elements Schema**: [DatabaseHealthStatus](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/DatabaseHealthStatus)
+
+This struct represents a database health status.
+
 This struct is referenced by the following structs:
 
 * [ElementsHealthStatus](elements_rest_schemas#elementshealthstatus)
@@ -3715,8 +4754,8 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_metadata|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The database name.|
+|_metadata|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The metadata.|
 
 <br>
 
@@ -3726,6 +4765,10 @@ This struct is referenced by the following structs:
 
 # ElementsDiscoveryHealthStatus
 
+> **Elements Schema**: [DiscoveryHealthStatus](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/DiscoveryHealthStatus)
+
+This struct represents a discovery health status.
+
 This struct is referenced by the following structs:
 
 * [ElementsHealthStatus](elements_rest_schemas#elementshealthstatus)
@@ -3734,8 +4777,8 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_records|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_known_hosts|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_records|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|An array of records.|
+|_known_hosts|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|An array holding the known hosts.|
 
 <br>
 
@@ -3745,6 +4788,10 @@ This struct is referenced by the following structs:
 
 # ElementsInstanceHealthStatus
 
+> **Elements Schema**: [InstanceHealthStatus](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/InstanceHealthStatus)
+
+This struct represents an instance health status.
+
 This struct is referenced by the following structs:
 
 * [ElementsHealthStatus](elements_rest_schemas#elementshealthstatus)
@@ -3753,8 +4800,8 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_instance_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_node_ids|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_instance_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The instance ID.|
+|_node_ids|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The node IDs.|
 
 <br>
 
@@ -3764,6 +4811,10 @@ This struct is referenced by the following structs:
 
 # ElementsRoutingHealthStatus
 
+> **Elements Schema**: [RoutingHealthStatus](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/RoutingHealthStatus)
+
+This struct represents a routing health status.
+
 This struct is referenced by the following structs:
 
 * [ElementsHealthStatus](elements_rest_schemas#elementshealthstatus)
@@ -3772,10 +4823,10 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_instance_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_routing_table|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_master_node_routing_table|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_application_node_routing_table|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_instance_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The instance ID.|
+|_routing_table|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The routing table.|
+|_master_node_routing_table|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The master node routing table.|
+|_application_node_routing_table|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The application node routing table.|
 
 <br>
 
@@ -3785,6 +4836,10 @@ This struct is referenced by the following structs:
 
 # ElementsInvokerHealthStatus
 
+> **Elements Schema**: [InvokerHealthStatus](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/InvokerHealthStatus)
+
+This struct represents an invoker health status.
+
 This struct is referenced by the following structs:
 
 * [ElementsHealthStatus](elements_rest_schemas#elementshealthstatus)
@@ -3793,8 +4848,8 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|_priorities|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_connected_peers|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_priorities|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|An array of priorities.|
+|_connected_peers|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|An array of connected peers.|
 
 <br>
 
@@ -3804,19 +4859,27 @@ This struct is referenced by the following structs:
 
 # ElementsHealthStatus
 
+> **Elements Schema**: [HealthStatus](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/HealthStatus)
+
+This struct represents a health status.
+
+This struct is referenced by the following functions:
+
+* [elements_health_get_server_health](health#elements_health_get_server_health)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_checks_failed|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_checks_performed|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_overall_health|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_problems|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_instance_status|[ElementsInstanceHealthStatus](elements_rest_schemas#elementsinstancehealthstatus)||
-|_database_status|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsDatabaseHealthStatus](elements_rest_schemas#elementsdatabasehealthstatus)||
-|_discovery_health_status|[ElementsDiscoveryHealthStatus](elements_rest_schemas#elementsdiscoveryhealthstatus)||
-|_routing_health_status|[ElementsRoutingHealthStatus](elements_rest_schemas#elementsroutinghealthstatus)||
-|_invoker_health_status|[ElementsInvokerHealthStatus](elements_rest_schemas#elementsinvokerhealthstatus)||
+|_checks_failed|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of checks failed.|
+|_checks_performed|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of checks performed.|
+|_overall_health|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The overall health.|
+|_problems|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|An array holding the problems.|
+|_instance_status|[ElementsInstanceHealthStatus](elements_rest_schemas#elementsinstancehealthstatus)|The instance status.|
+|_database_status|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsDatabaseHealthStatus](elements_rest_schemas#elementsdatabasehealthstatus)|The database status.|
+|_discovery_health_status|[ElementsDiscoveryHealthStatus](elements_rest_schemas#elementsdiscoveryhealthstatus)|The discovery health status.|
+|_routing_health_status|[ElementsRoutingHealthStatus](elements_rest_schemas#elementsroutinghealthstatus)|The routing health status.|
+|_invoker_health_status|[ElementsInvokerHealthStatus](elements_rest_schemas#elementsinvokerhealthstatus)|The invoker health status.|
 
 <br>
 
@@ -3826,13 +4889,21 @@ This struct is referenced by the following structs:
 
 # ElementsVersion
 
+> **Elements Schema**: [Version](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/Version)
+
+This struct represents an elements version.
+
+This struct is referenced by the following functions:
+
+* [elements_version_get_version](version#elements_version_get_version)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_version|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_revision|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_timestamp|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_version|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The version.|
+|_revision|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The revision.|
+|_timestamp|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The timestamp.|
 
 <br>
 
@@ -3842,24 +4913,33 @@ This struct is referenced by the following structs:
 
 # ElementsUserCreateResponse
 
+> **Elements Schema**: [UserCreateResponse](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UserCreateResponse)
+
+This struct represents the response to a user creation request.
+
+This struct is referenced by the following functions:
+
+* [elements_signup_sign_up_user](signup#elements_signup_sign_up_user)
+* [elements_user_create_user](user#elements_user_create_user)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_email|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_first_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_last_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_level|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_active|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_facebook_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_firebase_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_apple_sign_in_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_primary_phone_nb|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_profiles|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProfile](elements_rest_schemas#elementsprofile)||
-|_password|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_linked_accounts|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user ID.|
+|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the user.|
+|_email|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's email.|
+|_first_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's first name.|
+|_last_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's last name.|
+|_level|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's privilege level. Allowed values: `"UNPRIVILEGED"`, `"USER"`, `"SUPERUSER"`|
+|_active|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the user is active or not.|
+|_facebook_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's Facebook ID.|
+|_firebase_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's Firebase ID.|
+|_apple_sign_in_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's Apple Sign In ID.|
+|_primary_phone_nb|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's primary phone number.|
+|_profiles|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsProfile](elements_rest_schemas#elementsprofile)|The user's profiles.|
+|_password|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's password.|
+|_linked_accounts|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's linked accounts.|
 
 <br>
 
@@ -3868,6 +4948,10 @@ This struct is referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ElementsCreateProfileSignupRequest
+
+> **Elements Schema**: [CreateProfileSignupRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/CreateProfileSignupRequest)
+
+This struct represents a profile signup request, which is used in conjunction with the user creation request to specify.
 
 This struct is referenced by the following structs:
 
@@ -3889,20 +4973,24 @@ This struct is referenced by the following structs:
 
 # ElementsUserCreateRequest
 
+> **Elements Schema**: [UserCreateRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UserCreateRequest)
+
+This struct represents a user creation request.
+
 This struct is referenced by the following functions:
 
-* [elements_sign_up_user](elements_rest_api#elements_sign_up_user)
-* [elements_create_user](elements_rest_api#elements_create_user)
+* [elements_signup_sign_up_user](signup#elements_signup_sign_up_user)
+* [elements_user_create_user](user#elements_user_create_user)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_email|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_primary_phone_nb|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_first_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_last_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's name.|
+|_email|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's email.|
+|_primary_phone_nb|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's primary phone number.|
+|_first_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's first name.|
+|_last_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's last name.|
 |_password|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's plaintext password, only to be provided in POST/PUT requests in the User Resource REST API interface. In the future, a dedicated REST API model may be constructed instead of using a direct User model.|
 |_level|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's level to assign. Depending on the usage, the server may ignore this field and assign its own description.|
 |_profiles|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsCreateProfileSignupRequest](elements_rest_schemas#elementscreateprofilesignuprequest)|A list of profiles to assign to this user during creation. The server will attempt to create a profile for each item in this list.|
@@ -3915,14 +5003,22 @@ This struct is referenced by the following functions:
 
 # ElementsPaginationUser
 
+> **Elements Schema**: [PaginationUser](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/PaginationUser)
+
+This struct represents a pagination of users.
+
+This struct is referenced by the following functions:
+
+* [elements_user_get_users](user#elements_user_get_users)
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)||
-|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsUser](elements_rest_schemas#elementsuser)||
+|_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the pagination.|
+|_total|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of results.|
+|_approximation|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether this is an approximation or not.|
+|_objects|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [ElementsUser](elements_rest_schemas#elementsuser)|An array holding structs representing the users.|
 
 <br>
 
@@ -3932,20 +5028,24 @@ This struct is referenced by the following functions:
 
 # ElementsUserUpdateRequest
 
+> **Elements Schema**: [UserUpdateRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UserUpdateRequest)
+
+This struct represents a user update request.
+
 This struct is referenced by the following functions:
 
-* [elements_update_user](elements_rest_api#elements_update_user)
+* [elements_user_update_user](user#elements_user_update_user)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_email|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_level|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_primary_phone_nb|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_first_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
-|_last_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's name.|
+|_email|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's email.|
+|_level|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's privilege level. Allowed values: `"UNPRIVILEGED"`, `"USER"`, `"SUPERUSER"`|
+|_primary_phone_nb|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's primary phone number.|
+|_first_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's first name.|
+|_last_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's last name.|
 |_password|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user's plaintext password, only to be provided in POST/PUT requests in the User Resource REST API interface. In the future, a dedicated REST API model may be constructed instead of using a direct User model.|
 
 <br>
@@ -3956,9 +5056,13 @@ This struct is referenced by the following functions:
 
 # ElementsUserUpdatePasswordRequest
 
+> **Elements Schema**: [UserUpdatePasswordRequest](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/UserUpdatePasswordRequest)
+
+This struct represents a password update for a user.
+
 This struct is referenced by the following functions:
 
-* [elements_update_user_password](elements_rest_api#elements_update_user_password)
+* [elements_user_update_user_password](user#elements_user_update_user_password)
 
 <br>
 
@@ -3976,11 +5080,223 @@ This struct is referenced by the following functions:
 
 # ElementsErrorResponse
 
+> **Elements Schema**: [ErrorResponse](https://namazustudios.com/rest/api/?version=3.3.10/#/schemas/ErrorResponse)
+
+This struct represents an error response.
+
 <br>
 
 |Member|Type|Description|
 |----|----|----|
 |_code|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A machine readable code of the error.|
 |_message|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A description of the error. This error is not intended to be displayed to the end-user, rather it is it designed to relay information to the application developer.|
+
+<br>
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# ElementsRequest
+
+This struct represents an request to an Elements endpoint.
+
+This struct is referenced by the following functions:
+
+* [elements_ios_upload_apple_iap_receipt](ios#elements_ios_upload_apple_iap_receipt)
+* [elements_application_get_application_profiles](application#elements_application_get_application_profiles)
+* [elements_application_get_applications](application#elements_application_get_applications)
+* [elements_application_create_application](application#elements_application_create_application)
+* [elements_application_get_application](application#elements_application_get_application)
+* [elements_application_update_application](application#elements_application_update_application)
+* [elements_application_delete_application](application#elements_application_delete_application)
+* [elements_application_create_facebook_application_configuration](application#elements_application_create_facebook_application_configuration)
+* [elements_application_get_facebook_application_configuration](application#elements_application_get_facebook_application_configuration)
+* [elements_application_update_facebook_application_configuration](application#elements_application_update_facebook_application_configuration)
+* [elements_application_delete_facebook_application_configuration](application#elements_application_delete_facebook_application_configuration)
+* [elements_application_create_firebase_application_configuration](application#elements_application_create_firebase_application_configuration)
+* [elements_application_get_firebase_application_configuration](application#elements_application_get_firebase_application_configuration)
+* [elements_application_update_firebase_application_configuration](application#elements_application_update_firebase_application_configuration)
+* [elements_application_delete_firebase_application_configuration](application#elements_application_delete_firebase_application_configuration)
+* [elements_application_create_google_play_application_configuration](application#elements_application_create_google_play_application_configuration)
+* [elements_application_get_google_play_application_configuration](application#elements_application_get_google_play_application_configuration)
+* [elements_application_update_google_play_application_configuration](application#elements_application_update_google_play_application_configuration)
+* [elements_application_delete_google_play_application_configuration](application#elements_application_delete_google_play_application_configuration)
+* [elements_application_update_product_bundle_for_application_configuration](application#elements_application_update_product_bundle_for_application_configuration)
+* [elements_application_create_ios_application_configuration](application#elements_application_create_ios_application_configuration)
+* [elements_application_get_ios_application_configuration](application#elements_application_get_ios_application_configuration)
+* [elements_application_update_ios_application_configuration](application#elements_application_update_ios_application_configuration)
+* [elements_application_delete_ios_application_configuration](application#elements_application_delete_ios_application_configuration)
+* [elements_application_update_product_bundle_for_application_configuration_1](application#elements_application_update_product_bundle_for_application_configuration_1)
+* [elements_application_create_matchmaking_application_configuration](application#elements_application_create_matchmaking_application_configuration)
+* [elements_application_get_matchmaking_application_configuration](application#elements_application_get_matchmaking_application_configuration)
+* [elements_application_update_matchmaking_application_configuration](application#elements_application_update_matchmaking_application_configuration)
+* [elements_application_delete_matchmaking_application_configuration](application#elements_application_delete_matchmaking_application_configuration)
+* [elements_application_create_psn_application_configuration](application#elements_application_create_psn_application_configuration)
+* [elements_application_get_psn_application_configuration](application#elements_application_get_psn_application_configuration)
+* [elements_application_update_psn_application_configuration](application#elements_application_update_psn_application_configuration)
+* [elements_application_delete_psn_application_configuration](application#elements_application_delete_psn_application_configuration)
+* [elements_auth_scheme_get_auth_schemes](auth#elements_auth_scheme_get_auth_schemes)
+* [elements_auth_scheme_create_auth_scheme](auth#elements_auth_scheme_create_auth_scheme)
+* [elements_auth_scheme_get_auth_scheme](auth#elements_auth_scheme_get_auth_scheme)
+* [elements_auth_scheme_update_auth_scheme](auth#elements_auth_scheme_update_auth_scheme)
+* [elements_auth_scheme_delete_auth_scheme](auth#elements_auth_scheme_delete_auth_scheme)
+* [elements_auth_create_oauth2_session](auth#elements_auth_create_oauth2_session)
+* [elements_auth_scheme_get_auth_schemes_1](auth#elements_auth_scheme_get_auth_schemes_1)
+* [elements_auth_scheme_create_auth_scheme_1](auth#elements_auth_scheme_create_auth_scheme_1)
+* [elements_auth_scheme_get_auth_scheme_1](auth#elements_auth_scheme_get_auth_scheme_1)
+* [elements_auth_scheme_update_auth_scheme_1](auth#elements_auth_scheme_update_auth_scheme_1)
+* [elements_auth_scheme_delete_auth_scheme_1](auth#elements_auth_scheme_delete_auth_scheme_1)
+* [elements_auth_create_oidc_session](auth#elements_auth_create_oidc_session)
+* [elements_auth_scheme_get_auth_schemes_2](auth#elements_auth_scheme_get_auth_schemes_2)
+* [elements_auth_scheme_create_auth_scheme_2](auth#elements_auth_scheme_create_auth_scheme_2)
+* [elements_auth_scheme_get_auth_scheme_2](auth#elements_auth_scheme_get_auth_scheme_2)
+* [elements_auth_scheme_update_auth_scheme_2](auth#elements_auth_scheme_update_auth_scheme_2)
+* [elements_auth_scheme_delete_auth_scheme_2](auth#elements_auth_scheme_delete_auth_scheme_2)
+* [elements_blockchain_get_smart_contracts](blockchain#elements_blockchain_get_smart_contracts)
+* [elements_blockchain_create_smart_contract](blockchain#elements_blockchain_create_smart_contract)
+* [elements_blockchain_get_smart_contract](blockchain#elements_blockchain_get_smart_contract)
+* [elements_blockchain_update_smart_contract](blockchain#elements_blockchain_update_smart_contract)
+* [elements_blockchain_delete_contract](blockchain#elements_blockchain_delete_contract)
+* [elements_blockchain_get_vaults](blockchain#elements_blockchain_get_vaults)
+* [elements_blockchain_create_vault](blockchain#elements_blockchain_create_vault)
+* [elements_blockchain_get_vault](blockchain#elements_blockchain_get_vault)
+* [elements_blockchain_update_vault](blockchain#elements_blockchain_update_vault)
+* [elements_blockchain_delete_vault](blockchain#elements_blockchain_delete_vault)
+* [elements_blockchain_get_wallets](blockchain#elements_blockchain_get_wallets)
+* [elements_blockchain_create_wallet](blockchain#elements_blockchain_create_wallet)
+* [elements_blockchain_get_wallet](blockchain#elements_blockchain_get_wallet)
+* [elements_blockchain_update_wallet](blockchain#elements_blockchain_update_wallet)
+* [elements_blockchain_delete_wallet](blockchain#elements_blockchain_delete_wallet)
+* [elements_blockchain_get_wallet_1](blockchain#elements_blockchain_get_wallet_1)
+* [elements_deployment_get_deployments](deployment#elements_deployment_get_deployments)
+* [elements_deployment_create_new_deployment](deployment#elements_deployment_create_new_deployment)
+* [elements_deployment_get_deployment](deployment#elements_deployment_get_deployment)
+* [elements_deployment_delete_deployment](deployment#elements_deployment_delete_deployment)
+* [elements_deployment_get_current_deployment](deployment#elements_deployment_get_current_deployment)
+* [elements_deployment_update_deployment](deployment#elements_deployment_update_deployment)
+* [elements_codegen_generate_code](codegen#elements_codegen_generate_code)
+* [elements_followee_get_followers](follower#elements_followee_get_followers)
+* [elements_follower_create_follower](follower#elements_follower_create_follower)
+* [elements_follower_delete_follower](follower#elements_follower_delete_follower)
+* [elements_follower_get_follower](follower#elements_follower_get_follower)
+* [elements_friend_get_friend](friend#elements_friend_get_friend)
+* [elements_friend_delete_friend_registration](friend#elements_friend_delete_friend_registration)
+* [elements_friend_get_friends](friend#elements_friend_get_friends)
+* [elements_item_get_items](item#elements_item_get_items)
+* [elements_item_create_item](item#elements_item_create_item)
+* [elements_item_get_item_by_identifier](item#elements_item_get_item_by_identifier)
+* [elements_item_update_item](item#elements_item_update_item)
+* [elements_google_upload_google_play_iap_purchase](google#elements_google_upload_google_play_iap_purchase)
+* [elements_index_build_indexes](index#elements_index_build_indexes)
+* [elements_index_get_plans](index#elements_index_get_plans)
+* [elements_inventory_get_advanced_inventory_item](inventory#elements_inventory_get_advanced_inventory_item)
+* [elements_inventory_update_simple_inventory_item](inventory#elements_inventory_update_simple_inventory_item)
+* [elements_inventory_delete_advanced_inventory_item](inventory#elements_inventory_delete_advanced_inventory_item)
+* [elements_inventory_adjust_advanced_inventory_item_quantity](inventory#elements_inventory_adjust_advanced_inventory_item_quantity)
+* [elements_inventory_get_advanced_inventory_items](inventory#elements_inventory_get_advanced_inventory_items)
+* [elements_inventory_create_advanced_inventory_item](inventory#elements_inventory_create_advanced_inventory_item)
+* [elements_inventory_get_distinct_inventory_items](inventory#elements_inventory_get_distinct_inventory_items)
+* [elements_inventory_create_distinct_inventory_item](inventory#elements_inventory_create_distinct_inventory_item)
+* [elements_inventory_update_distinct_inventory_item](inventory#elements_inventory_update_distinct_inventory_item)
+* [elements_inventory_delete_distinct_inventory_item](inventory#elements_inventory_delete_distinct_inventory_item)
+* [elements_inventory_get_distinct_inventory_item](inventory#elements_inventory_get_distinct_inventory_item)
+* [elements_inventory_get_simple_inventory_item](inventory#elements_inventory_get_simple_inventory_item)
+* [elements_inventory_update_simple_inventory_item_1](inventory#elements_inventory_update_simple_inventory_item_1)
+* [elements_inventory_delete_simple_inventory_item](inventory#elements_inventory_delete_simple_inventory_item)
+* [elements_inventory_adjust_simple_inventory_item_quantity](inventory#elements_inventory_adjust_simple_inventory_item_quantity)
+* [elements_inventory_get_simple_inventory_items](inventory#elements_inventory_get_simple_inventory_items)
+* [elements_inventory_create_simple_inventory_item](inventory#elements_inventory_create_simple_inventory_item)
+* [elements_invite_get_matched_user_profiles_with_phone_numbers](invite#elements_invite_get_matched_user_profiles_with_phone_numbers)
+* [elements_large_object_mp_create_large_object](largeobject#elements_large_object_mp_create_large_object)
+* [elements_large_object_get_large_object](largeobject#elements_large_object_get_large_object)
+* [elements_large_object_update_large_object](largeobject#elements_large_object_update_large_object)
+* [elements_large_object_delete_large_object](largeobject#elements_large_object_delete_large_object)
+* [elements_large_object_update_large_object_contents](largeobject#elements_large_object_update_large_object_contents)
+* [elements_leaderboard_get_leaderboards](leaderboard#elements_leaderboard_get_leaderboards)
+* [elements_leaderboard_create_leaderboard](leaderboard#elements_leaderboard_create_leaderboard)
+* [elements_leaderboard_get_leaderboard](leaderboard#elements_leaderboard_get_leaderboard)
+* [elements_leaderboard_update_leaderboard](leaderboard#elements_leaderboard_update_leaderboard)
+* [elements_leaderboard_delete_leaderboard](leaderboard#elements_leaderboard_delete_leaderboard)
+* [elements_rank_get_global_rank_tabular](rank#elements_rank_get_global_rank_tabular)
+* [elements_rank_get_rank_among_friends](rank#elements_rank_get_rank_among_friends)
+* [elements_rank_get_rank_among_mutual_followers](rank#elements_rank_get_rank_among_mutual_followers)
+* [elements_score_create_score](score#elements_score_create_score)
+* [elements_match_get_matches](match#elements_match_get_matches)
+* [elements_match_create_match](match#elements_match_create_match)
+* [elements_match_get_match](match#elements_match_get_match)
+* [elements_match_delete_match](match#elements_match_delete_match)
+* [elements_metadata_get_metadata_objects](metadata#elements_metadata_get_metadata_objects)
+* [elements_metadata_create_metadata](metadata#elements_metadata_create_metadata)
+* [elements_metadata_get_metadata_object](metadata#elements_metadata_get_metadata_object)
+* [elements_metadata_update_metadata](metadata#elements_metadata_update_metadata)
+* [elements_metadata_delete_metadata](metadata#elements_metadata_delete_metadata)
+* [elements_mission_get_missions](mission#elements_mission_get_missions)
+* [elements_mission_create_mission](mission#elements_mission_create_mission)
+* [elements_mission_get_mission_by_name_or_id](mission#elements_mission_get_mission_by_name_or_id)
+* [elements_mission_update_mission](mission#elements_mission_update_mission)
+* [elements_mission_delete_mission](mission#elements_mission_delete_mission)
+* [elements_progress_get_progress_tabular](progress#elements_progress_get_progress_tabular)
+* [elements_progress_create_progress](progress#elements_progress_create_progress)
+* [elements_progress_delete_progress](progress#elements_progress_delete_progress)
+* [elements_progress_get_progress_by_name_or_id](progress#elements_progress_get_progress_by_name_or_id)
+* [elements_progress_update_progress](progress#elements_progress_update_progress)
+* [elements_reward_issuance_get_reward_issuance](reward_issuance#elements_reward_issuance_get_reward_issuance)
+* [elements_reward_issuance_get_reward_issuances](reward_issuance#elements_reward_issuance_get_reward_issuances)
+* [elements_reward_issuance_redeem_reward_issuance](reward_issuance#elements_reward_issuance_redeem_reward_issuance)
+* [elements_reward_issuance_redeem_reward_issuances](reward_issuance#elements_reward_issuance_redeem_reward_issuances)
+* [elements_schedule_get_schedule_events](schedule#elements_schedule_get_schedule_events)
+* [elements_schedule_create_schedule_event](schedule#elements_schedule_create_schedule_event)
+* [elements_schedule_get_schedule_event_by_name_or_id](schedule#elements_schedule_get_schedule_event_by_name_or_id)
+* [elements_schedule_update_schedule_event](schedule#elements_schedule_update_schedule_event)
+* [elements_schedule_delete_schedule_event](schedule#elements_schedule_delete_schedule_event)
+* [elements_schedule_get_schedule_progresses](schedule#elements_schedule_get_schedule_progresses)
+* [elements_schedule_get_schedules](schedule#elements_schedule_get_schedules)
+* [elements_schedule_create_schedule](schedule#elements_schedule_create_schedule)
+* [elements_schedule_get_schedule_by_name_or_id](schedule#elements_schedule_get_schedule_by_name_or_id)
+* [elements_schedule_update_schedule](schedule#elements_schedule_update_schedule)
+* [elements_schedule_delete_schedule](schedule#elements_schedule_delete_schedule)
+* [elements_notification_create_fcm_registration](notification#elements_notification_create_fcm_registration)
+* [elements_notification_update_registration](notification#elements_notification_update_registration)
+* [elements_notification_delete_fcm_registration](notification#elements_notification_delete_fcm_registration)
+* [elements_profile_get_profiles](profile#elements_profile_get_profiles)
+* [elements_profile_create_profile](profile#elements_profile_create_profile)
+* [elements_profile_update_profile](profile#elements_profile_update_profile)
+* [elements_profile_deactivate_profile](profile#elements_profile_deactivate_profile)
+* [elements_profile_get_current_profile](profile#elements_profile_get_current_profile)
+* [elements_profile_get_profile](profile#elements_profile_get_profile)
+* [elements_profile_update_profile_image](profile#elements_profile_update_profile_image)
+* [elements_save_data_get_save_data_documents](save_data#elements_save_data_get_save_data_documents)
+* [elements_save_data_create_save_document](save_data#elements_save_data_create_save_document)
+* [elements_save_data_update_save_document](save_data#elements_save_data_update_save_document)
+* [elements_save_data_delete_save_document](save_data#elements_save_data_delete_save_document)
+* [elements_save_data_get_save_data_document](save_data#elements_save_data_get_save_data_document)
+* [elements_save_data_get_user_save_data_document_by_slot](save_data#elements_save_data_get_user_save_data_document_by_slot)
+* [elements_metadata_spec_get_metadata_specs](metadata#elements_metadata_spec_get_metadata_specs)
+* [elements_metadata_spec_get_editor_schema](metadata#elements_metadata_spec_get_editor_schema)
+* [elements_metadata_spec_get_json_schema](metadata#elements_metadata_spec_get_json_schema)
+* [elements_metadata_spec_get_metadata_spec](metadata#elements_metadata_spec_get_metadata_spec)
+* [elements_mock_session_create_mock_session](session#elements_mock_session_create_mock_session)
+* [elements_session_blacklist_session](session#elements_session_blacklist_session)
+* [elements_session_create_username_password_session](session#elements_session_create_username_password_session)
+* [elements_health_get_server_health](health#elements_health_get_server_health)
+* [elements_version_get_version](version#elements_version_get_version)
+* [elements_signup_sign_up_user](signup#elements_signup_sign_up_user)
+* [elements_user_get_users](user#elements_user_get_users)
+* [elements_user_create_user](user#elements_user_create_user)
+* [elements_user_get_user](user#elements_user_get_user)
+* [elements_user_deactivate_user](user#elements_user_deactivate_user)
+* [elements_user_get_current_user](user#elements_user_get_current_user)
+* [elements_user_update_user](user#elements_user_update_user)
+* [elements_user_update_user_password](user#elements_user_update_user_password)
+* [elements_follower_get_followers_1](follower#elements_follower_get_followers_1)
+* [elements_large_object_create_large_object_1](largeobject#elements_large_object_create_large_object_1)
+* [elements_large_object_create_large_object_from_url](largeobject#elements_large_object_create_large_object_from_url)
+* [elements_metadata_spec_create_metadata_spec](metadata#elements_metadata_spec_create_metadata_spec)
+* [elements_metadata_spec_delete_metadata_spec](metadata#elements_metadata_spec_delete_metadata_spec)
+* [elements_metadata_spec_update_metadata_spec](metadata#elements_metadata_spec_update_metadata_spec)
+* [elements_save_data_get_profile_save_data_document_by_slot](save_data#elements_save_data_get_profile_save_data_document_by_slot)
+
+<br>
 
 <br>
