@@ -33,7 +33,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 > **Elements Operation**: [getSmartContracts](https://namazustudios.com/rest/api/?version=3.3.10/#/operations/getSmartContracts)
 
-This function gets a pagination of SmartContracts (see ${Struct.ElementsSmartContract}).
+This function gets a pagination of SmartContracts.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Callback Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm).
 

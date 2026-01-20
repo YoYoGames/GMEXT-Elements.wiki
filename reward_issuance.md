@@ -21,7 +21,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 > **Elements Operation**: [getRewardIssuance](https://namazustudios.com/rest/api/?version=3.3.10/#/operations/getRewardIssuance)
 
-This function retrieves a single RewardIssuance (${Struct.ElementsRewardIssuance}) by ID.
+This function retrieves a single RewardIssuance by ID.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Callback Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm).
 

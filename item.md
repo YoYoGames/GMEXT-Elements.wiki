@@ -21,7 +21,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 > **Elements Operation**: [getItems](https://namazustudios.com/rest/api/?version=3.3.10/#/operations/getItems)
 
-This function searches all items and returns all matching items (see ${Struct.ElementsItem}), filtered by the passed in search parameters. If multiple tags are specified, then all items that contain at least one of the passed in tags is returned.
+This function searches all items and returns all matching items, filtered by the passed in search parameters. If multiple tags are specified, then all items that contain at least one of the passed in tags is returned.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Callback Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm).
 
@@ -76,7 +76,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 > **Elements Operation**: [createItem](https://namazustudios.com/rest/api/?version=3.3.10/#/operations/createItem)
 
-Supplying an item object, this function will create a new item with a newly assigned unique ID. The Item representation returned in the response body (${Struct.ElementsItem}) is a representation of the Item as persisted with a unique identifier signed and with its fields properly normalized. The supplied item object submitted with the request must have a name property that is unique across all items.
+Supplying an item object, this function will create a new item with a newly assigned unique ID. The Item representation returned in the response body is a representation of the Item as persisted with a unique identifier signed and with its fields properly normalized. The supplied item object submitted with the request must have a name property that is unique across all items.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Callback Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm).
 

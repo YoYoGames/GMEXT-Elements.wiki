@@ -292,7 +292,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 > **Elements Operation**: [createOauth2Session](https://namazustudios.com/rest/api/?version=3.3.10/#/operations/createOauth2Session)
 
-This function begins a session by accepting a session request with parameters matching the specified OAuth2 Scheme. Upon successful validation against the scheme provided in the path, this will return a ${Struct.ElementsSession} which can be used for authentication. If there is no User associated with the supplied credentials, this will implicitly create a new account and will include that account information in the response. If there is an account, or this method receives an existing session key, this will link to the existing scheme if the account was not previously linked.
+This function begins a session by accepting a session request with parameters matching the specified OAuth2 Scheme. Upon successful validation against the scheme provided in the path, this will return a session which can be used for authentication. If there is no User associated with the supplied credentials, this will implicitly create a new account and will include that account information in the response. If there is an account, or this method receives an existing session key, this will link to the existing scheme if the account was not previously linked.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Callback Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm).
 
@@ -601,7 +601,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 > **Elements Operation**: [createOidcSession](https://namazustudios.com/rest/api/?version=3.3.10/#/operations/createOidcSession)
 
-This function begins a session by accepting a JWT. Upon successful validation against the scheme provided in the path, this will return a ${Struct.ElementsSession} which can be used for authentication. If there is no User associated with the supplied credentials, this will implicitly create a new account and will include that account information in the response. If there is an account, or this method receives an existing session key, this will link to the existing scheme if the account was not previously linked.
+This function begins a session by accepting a JWT. Upon successful validation against the scheme provided in the path, this will return a session which can be used for authentication. If there is no User associated with the supplied credentials, this will implicitly create a new account and will include that account information in the response. If there is an account, or this method receives an existing session key, this will link to the existing scheme if the account was not previously linked.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Callback Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm).
 

@@ -18,7 +18,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 > **Elements Operation**: [uploadGooglePlayIapPurchase](https://namazustudios.com/rest/api/?version=3.3.10/#/operations/uploadGooglePlayIapPurchase)
 
-This function uploads Google Play IAP Receipt data (package name, product ID and Google Play-issued purchase token). Returns an array of ${Struct.ElementsRewardIssuance}, some or all of which may be already redeemed.
+This function uploads Google Play IAP Receipt data (package name, product ID and Google Play-issued purchase token). Returns an array of reward issuances, some or all of which may be already redeemed.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Callback Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm).
 

@@ -20,7 +20,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 > **Elements Operation**: [getFriend](https://namazustudios.com/rest/api/?version=3.3.10/#/operations/getFriend)
 
-This function gets a specific ${Struct.ElementsFriend} using the ID of the friend.
+This function gets a specific friend using the ID of the friend.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Callback Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm).
 
